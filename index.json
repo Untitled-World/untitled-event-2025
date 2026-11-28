@@ -1,0 +1,4769 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-event-2025",
+  "kind": "event",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T20:09:06.820575+00:00",
+  "bundleCount": 191,
+  "fileCount": 451,
+  "totalBytes": 352277451,
+  "files": [
+    {
+      "path": "event_celebrate_2025/logo/logo.png",
+      "bundleName": "event/event_celebrate_2025/logo",
+      "sha256": "4a996f51719453fca43eff3cf0c5ee4db19bdd0d439294ddf13e8a4f067893e3",
+      "size": 145936,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_celebrate_2025/logo/logo-2.png",
+      "bundleName": "event/event_celebrate_2025/logo",
+      "sha256": "44278c9d758ad7985268074484ef99323f93f81a4f6bd98baf3cd06ec297bda6",
+      "size": 146898,
+      "width": 596,
+      "height": 297
+    },
+    {
+      "path": "event_celebrate_2025/screen/bg.png",
+      "bundleName": "event/event_celebrate_2025/screen",
+      "sha256": "36a3d6bb565c9900840b93177af53efcfb00103ea41ffc6c792d0b507f59d6ca",
+      "size": 2297218,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_celebrate_2025/screen/bg-2.png",
+      "bundleName": "event/event_celebrate_2025/screen",
+      "sha256": "36a3d6bb565c9900840b93177af53efcfb00103ea41ffc6c792d0b507f59d6ca",
+      "size": 2297218,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_celebrate_2025/screen/character.png",
+      "bundleName": "event/event_celebrate_2025/screen",
+      "sha256": "46ea15b1d146dbd611de1b43da8153cef5c5324544bb6ab4eff346b033220c97",
+      "size": 1110171,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_celebrate_2025/screen/character-2.png",
+      "bundleName": "event/event_celebrate_2025/screen",
+      "sha256": "06160a966b091e1114d9de814c460fbcaffd6090e423dab37b71c9218f3a2495",
+      "size": 1085447,
+      "width": 1207,
+      "height": 1171
+    },
+    {
+      "path": "event_celebrate_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_celebrate_2025/slide/deck",
+      "sha256": "75e294eee3e5603f415660e195d6768fca0fea875f5b3e3cb143f1fec61f658a",
+      "size": 392474,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_celebrate_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_celebrate_2025/slide/deck",
+      "sha256": "5b0b43e4dffffeab66cae40caf6c9ae85641a5c413a1f5da1945f587e7990ed5",
+      "size": 803850,
+      "width": 1224,
+      "height": 745
+    },
+    {
+      "path": "event_celebrate_2025/slide/top/event_02.png",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "b6d1fb0cb6d150068f4439ec97a563b7c273703a11965a36e1368be7c61f7f33",
+      "size": 508854,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_celebrate_2025/slide/top/event_01.png",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "7b53e802891f627c62d523a6bde70c15e4e900a709f9ec83ec362bea97144a51",
+      "size": 699239,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_celebrate_2025/slide/top/event_04.png",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "75e294eee3e5603f415660e195d6768fca0fea875f5b3e3cb143f1fec61f658a",
+      "size": 392474,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_celebrate_2025/slide/top/event_03.png",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "22fa18bb489c1690864a6d3e85abdafb77e08fc953c63efb5d03e7e1c3a9d327",
+      "size": 285249,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_celebrate_2025/slide/top/event_05.png",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "714a4c16de18634c604daa46c2443d6561d2210a94dbd6654f28d2ac43fc11f8",
+      "size": 804528,
+      "width": 1224,
+      "height": 745
+    },
+    {
+      "path": "event_cheerfutest2_2025/logo/logo.png",
+      "bundleName": "event/event_cheerfutest2_2025/logo",
+      "sha256": "b7a13abd12dda7ab16b1666dc8f774c073d43b19e7f7f0c2207f9245c1d0b49b",
+      "size": 29893,
+      "width": 574,
+      "height": 163
+    },
+    {
+      "path": "event_cheerfutest2_2025/logo/logo-2.png",
+      "bundleName": "event/event_cheerfutest2_2025/logo",
+      "sha256": "e91d6c265e25a1d37fe005729571bf15cc2dd70321b7802c4323b66ba0199abd",
+      "size": 32512,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_cheerfutest2_2025/screen/character.png",
+      "bundleName": "event/event_cheerfutest2_2025/screen",
+      "sha256": "20b15ad9518fdcd0336fe9d1f0b275f17b8be43d969619c06d467f26d475de08",
+      "size": 8183,
+      "width": 1600,
+      "height": 1259
+    },
+    {
+      "path": "event_cheerfutest2_2025/screen/bg.png",
+      "bundleName": "event/event_cheerfutest2_2025/screen",
+      "sha256": "65bcd31c9817a126aa28fa7291e67d92816fc4dcde7ca64b42b2ac3c69bdde86",
+      "size": 815300,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerfutest2_2025/screen/character-2.png",
+      "bundleName": "event/event_cheerfutest2_2025/screen",
+      "sha256": "7eceb4dd86db7239288212e77183a4f638fc3d723c80f7290c56adca35f5bc18",
+      "size": 82,
+      "width": 5,
+      "height": 4
+    },
+    {
+      "path": "event_cheerfutest2_2025/screen/bg-2.png",
+      "bundleName": "event/event_cheerfutest2_2025/screen",
+      "sha256": "65bcd31c9817a126aa28fa7291e67d92816fc4dcde7ca64b42b2ac3c69bdde86",
+      "size": 815300,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerfutest2_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_cheerfutest2_2025/slide/deck",
+      "sha256": "c0bea76e2609bf6e1e319dbbaad636854788067699c55369c0468aae6e5d312d",
+      "size": 329327,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest2_2025/slide/top/event_02.png",
+      "bundleName": "event/event_cheerfutest2_2025/slide/top",
+      "sha256": "dd08ae2f0cd35abbb4914b19f618847f3d7b0b2fffc849c3f0288d564a1f00c9",
+      "size": 491673,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest2_2025/slide/top/event_03.png",
+      "bundleName": "event/event_cheerfutest2_2025/slide/top",
+      "sha256": "c0bea76e2609bf6e1e319dbbaad636854788067699c55369c0468aae6e5d312d",
+      "size": 329327,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest2_2025/slide/top/event_01.png",
+      "bundleName": "event/event_cheerfutest2_2025/slide/top",
+      "sha256": "31b41e4ad40cf67926cca17c5107bef32e0a895fe2880a98300b331081e539a7",
+      "size": 214269,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest2_2025/team_image/event_cheerfutest2_2025_item_2.png",
+      "bundleName": "event/event_cheerfutest2_2025/team_image",
+      "sha256": "fff5035d397dc20c566a2b1c5b7ff9cd33f1af6f725b6bf051c7909436f41823",
+      "size": 12773,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "event_cheerfutest2_2025/team_image/event_cheerfutest2_2025_item_1.png",
+      "bundleName": "event/event_cheerfutest2_2025/team_image",
+      "sha256": "9e7208027513d17460631ec3358b15b7d1dd3c44b0d6c5d85de6b84efd2f958a",
+      "size": 12881,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "event_cheerfutest_2025/logo/logo.png",
+      "bundleName": "event/event_cheerfutest_2025/logo",
+      "sha256": "e91d6c265e25a1d37fe005729571bf15cc2dd70321b7802c4323b66ba0199abd",
+      "size": 32512,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_cheerfutest_2025/logo/logo-2.png",
+      "bundleName": "event/event_cheerfutest_2025/logo",
+      "sha256": "b7a13abd12dda7ab16b1666dc8f774c073d43b19e7f7f0c2207f9245c1d0b49b",
+      "size": 29893,
+      "width": 574,
+      "height": 163
+    },
+    {
+      "path": "event_cheerfutest_2025/screen/character.png",
+      "bundleName": "event/event_cheerfutest_2025/screen",
+      "sha256": "7eceb4dd86db7239288212e77183a4f638fc3d723c80f7290c56adca35f5bc18",
+      "size": 82,
+      "width": 5,
+      "height": 4
+    },
+    {
+      "path": "event_cheerfutest_2025/screen/character-2.png",
+      "bundleName": "event/event_cheerfutest_2025/screen",
+      "sha256": "20b15ad9518fdcd0336fe9d1f0b275f17b8be43d969619c06d467f26d475de08",
+      "size": 8183,
+      "width": 1600,
+      "height": 1259
+    },
+    {
+      "path": "event_cheerfutest_2025/screen/bg.png",
+      "bundleName": "event/event_cheerfutest_2025/screen",
+      "sha256": "b3bc7348e4daff8ac560a088a5d5582a1dc0a14182de9ef267d1e03dea34e66c",
+      "size": 815369,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerfutest_2025/screen/bg-2.png",
+      "bundleName": "event/event_cheerfutest_2025/screen",
+      "sha256": "b3bc7348e4daff8ac560a088a5d5582a1dc0a14182de9ef267d1e03dea34e66c",
+      "size": 815369,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerfutest_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_cheerfutest_2025/slide/deck",
+      "sha256": "34f8e9952b894ab6833f97230f029b3725a9e91f63f30e1e169ec24acb18c2f4",
+      "size": 330577,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest_2025/slide/top/event_03.png",
+      "bundleName": "event/event_cheerfutest_2025/slide/top",
+      "sha256": "34f8e9952b894ab6833f97230f029b3725a9e91f63f30e1e169ec24acb18c2f4",
+      "size": 330577,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest_2025/slide/top/event_02.png",
+      "bundleName": "event/event_cheerfutest_2025/slide/top",
+      "sha256": "819419a9b48e1d2a055a4faf4bb04a808de7f3df44c4a28b1c7747042162f583",
+      "size": 492144,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest_2025/slide/top/event_01.png",
+      "bundleName": "event/event_cheerfutest_2025/slide/top",
+      "sha256": "31b41e4ad40cf67926cca17c5107bef32e0a895fe2880a98300b331081e539a7",
+      "size": 214269,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerfutest_2025/team_image/event_cheerfutest_2025_item_1.png",
+      "bundleName": "event/event_cheerfutest_2025/team_image",
+      "sha256": "9e7208027513d17460631ec3358b15b7d1dd3c44b0d6c5d85de6b84efd2f958a",
+      "size": 12881,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "event_cheerfutest_2025/team_image/event_cheerfutest_2025_item_2.png",
+      "bundleName": "event/event_cheerfutest_2025/team_image",
+      "sha256": "fff5035d397dc20c566a2b1c5b7ff9cd33f1af6f725b6bf051c7909436f41823",
+      "size": 12773,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "event_cheerheart_2025/logo/logo.png",
+      "bundleName": "event/event_cheerheart_2025/logo",
+      "sha256": "1af8041345e71b4a0e8750703441a524d5a63f33c85922e355369471e140dd8f",
+      "size": 95618,
+      "width": 579,
+      "height": 262
+    },
+    {
+      "path": "event_cheerheart_2025/logo/logo-2.png",
+      "bundleName": "event/event_cheerheart_2025/logo",
+      "sha256": "4467c59577e59cce7f8d5144a47f6fad84c6beff985a8a50187552d0cb521280",
+      "size": 96655,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_cheerheart_2025/screen/bg.png",
+      "bundleName": "event/event_cheerheart_2025/screen",
+      "sha256": "61f3dc41b4bad95c5fc47360e35118224d3a0ea0352d1a3fa201fcc9251191ac",
+      "size": 2567438,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerheart_2025/screen/character.png",
+      "bundleName": "event/event_cheerheart_2025/screen",
+      "sha256": "5ab8cdf2c12a004570741cebbfff91e90308b3554e2c4a8490e92225572d8978",
+      "size": 798007,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_cheerheart_2025/screen/character-2.png",
+      "bundleName": "event/event_cheerheart_2025/screen",
+      "sha256": "dfe434085846bb6f46524a154cedde68a463aab00a6c8f70a4b7fc89122df886",
+      "size": 776947,
+      "width": 1145,
+      "height": 1198
+    },
+    {
+      "path": "event_cheerheart_2025/screen/bg-2.png",
+      "bundleName": "event/event_cheerheart_2025/screen",
+      "sha256": "61f3dc41b4bad95c5fc47360e35118224d3a0ea0352d1a3fa201fcc9251191ac",
+      "size": 2567438,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_cheerheart_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_cheerheart_2025/slide/deck",
+      "sha256": "0c8d44862c0a075c8a206c8c2c54a8094c9174cca38f06d95118ce3c48c95a82",
+      "size": 432969,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerheart_2025/slide/top/event_03.png",
+      "bundleName": "event/event_cheerheart_2025/slide/top",
+      "sha256": "014d3154829f522a459d58c2ed018e98c9c0f6feed6c90cd827982399a04deef",
+      "size": 302513,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerheart_2025/slide/top/event_04.png",
+      "bundleName": "event/event_cheerheart_2025/slide/top",
+      "sha256": "0c8d44862c0a075c8a206c8c2c54a8094c9174cca38f06d95118ce3c48c95a82",
+      "size": 432969,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerheart_2025/slide/top/event_02.png",
+      "bundleName": "event/event_cheerheart_2025/slide/top",
+      "sha256": "fa37d7a769664f580f8673043a9bdbb62c058d298a98bc002e117d844d2e9a5e",
+      "size": 486540,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_cheerheart_2025/slide/top/event_01.png",
+      "bundleName": "event/event_cheerheart_2025/slide/top",
+      "sha256": "829020da37cae702780e67c323292cc745a298c39287d17d9e7755577fdaac7f",
+      "size": 630489,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_choicesfuture_2025/logo/logo.png",
+      "bundleName": "event/event_choicesfuture_2025/logo",
+      "sha256": "72c77141f9d6e76388eb0a3edbe8c2c36ab4d0d6b63efceadc44eebc973f5452",
+      "size": 108222,
+      "width": 595,
+      "height": 227
+    },
+    {
+      "path": "event_choicesfuture_2025/logo/logo-2.png",
+      "bundleName": "event/event_choicesfuture_2025/logo",
+      "sha256": "b8d284c1cd7e91755769eb82c575fc6de32025788924e6aaa9d014a92ac53bbe",
+      "size": 109616,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_choicesfuture_2025/screen/bg.png",
+      "bundleName": "event/event_choicesfuture_2025/screen",
+      "sha256": "991855806a5b694d7a5cca99d5adef9562585a1c29888e6cff4b05f6c9d5c646",
+      "size": 2047050,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_choicesfuture_2025/screen/character.png",
+      "bundleName": "event/event_choicesfuture_2025/screen",
+      "sha256": "52e09fde2a87b5a6f56d133d7463938d42fa64d675166864fbafb1cdf768c8f2",
+      "size": 618012,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_choicesfuture_2025/screen/bg-2.png",
+      "bundleName": "event/event_choicesfuture_2025/screen",
+      "sha256": "991855806a5b694d7a5cca99d5adef9562585a1c29888e6cff4b05f6c9d5c646",
+      "size": 2047050,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_choicesfuture_2025/screen/character-2.png",
+      "bundleName": "event/event_choicesfuture_2025/screen",
+      "sha256": "8c68b9f00dbef6490dc908b15cd957c6d9f530da43ffa9c29bb608b0c2806f78",
+      "size": 589584,
+      "width": 877,
+      "height": 1159
+    },
+    {
+      "path": "event_choicesfuture_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_choicesfuture_2025/slide/deck",
+      "sha256": "4943d0863bfcca4eeecbc947dc8231aff6c82247c0cad959acba5579d1ae3dad",
+      "size": 438374,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_choicesfuture_2025/slide/top/event_03.png",
+      "bundleName": "event/event_choicesfuture_2025/slide/top",
+      "sha256": "7134cb9858a3882b6a4d50609dd01c4dfc646cd60e2259dbab402a6c1db292fa",
+      "size": 304964,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_choicesfuture_2025/slide/top/event_02.png",
+      "bundleName": "event/event_choicesfuture_2025/slide/top",
+      "sha256": "2d2347b4cdc4cfe8ec40459ef26d40d585279060cbb4c7ce68e4e47cf079dc14",
+      "size": 503793,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_choicesfuture_2025/slide/top/event_01.png",
+      "bundleName": "event/event_choicesfuture_2025/slide/top",
+      "sha256": "0e5e2e1393a6db8e876a75a82cd86e3ebb9148e5661b6563af107c4dcef38084",
+      "size": 706876,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_choicesfuture_2025/slide/top/event_04.png",
+      "bundleName": "event/event_choicesfuture_2025/slide/top",
+      "sha256": "4943d0863bfcca4eeecbc947dc8231aff6c82247c0cad959acba5579d1ae3dad",
+      "size": 438374,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colorcross_2025/logo/logo.png",
+      "bundleName": "event/event_colorcross_2025/logo",
+      "sha256": "19f70261fed6afde621c6fd27fa00800f04f09ac91d8cfa70bbdb8c154f9e29a",
+      "size": 144888,
+      "width": 600,
+      "height": 295
+    },
+    {
+      "path": "event_colorcross_2025/logo/logo-2.png",
+      "bundleName": "event/event_colorcross_2025/logo",
+      "sha256": "8e24d2ed59ab78d659562beaf08f773b9889400a2c57be6c9aa38450f193f718",
+      "size": 143948,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_colorcross_2025/screen/bg.png",
+      "bundleName": "event/event_colorcross_2025/screen",
+      "sha256": "a129decead7bfda9b7b4daf2495c14e0eb04d633286ae1c6eddb10d8eff69cac",
+      "size": 2778419,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_colorcross_2025/screen/character.png",
+      "bundleName": "event/event_colorcross_2025/screen",
+      "sha256": "a36ccb380f008a3c5ca4df36ca6e00180671037132a19293b7ec3980ae63e56c",
+      "size": 701100,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_colorcross_2025/screen/character-2.png",
+      "bundleName": "event/event_colorcross_2025/screen",
+      "sha256": "71b70fb443b4561bf54b0cfafbbd5ea417887ba8ce32b5589de9a751c7aab133",
+      "size": 663548,
+      "width": 779,
+      "height": 1173
+    },
+    {
+      "path": "event_colorcross_2025/screen/bg-2.png",
+      "bundleName": "event/event_colorcross_2025/screen",
+      "sha256": "a129decead7bfda9b7b4daf2495c14e0eb04d633286ae1c6eddb10d8eff69cac",
+      "size": 2778419,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_colorcross_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_colorcross_2025/slide/deck",
+      "sha256": "516b78305193d3296adfb2c4e94cbfbdfa9ff7c6d74132f63dce9ee9fe8f9879",
+      "size": 435210,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colorcross_2025/slide/top/event_01.png",
+      "bundleName": "event/event_colorcross_2025/slide/top",
+      "sha256": "783aecf5fab3c45ca6a887510b7ac386ec2b6f7ebcb179b29042edb653bb4a7e",
+      "size": 670725,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colorcross_2025/slide/top/event_02.png",
+      "bundleName": "event/event_colorcross_2025/slide/top",
+      "sha256": "f8cfec21141d443bb48df8d7f171c3f9c74c162763bba52e43225d758946d9fd",
+      "size": 505985,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colorcross_2025/slide/top/event_03.png",
+      "bundleName": "event/event_colorcross_2025/slide/top",
+      "sha256": "779d371ff27b052e70b3a1953a175bfb35b26b0bd8a67d5965b5731449487dc0",
+      "size": 286461,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colorcross_2025/slide/top/event_04.png",
+      "bundleName": "event/event_colorcross_2025/slide/top",
+      "sha256": "516b78305193d3296adfb2c4e94cbfbdfa9ff7c6d74132f63dce9ee9fe8f9879",
+      "size": 435210,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colors_2025/logo/logo.png",
+      "bundleName": "event/event_colors_2025/logo",
+      "sha256": "79dc803b128c752a9430e3c3b55f3bb398495eca312b417bd3c004e4350b0e7e",
+      "size": 253397,
+      "width": 581,
+      "height": 292
+    },
+    {
+      "path": "event_colors_2025/logo/logo-2.png",
+      "bundleName": "event/event_colors_2025/logo",
+      "sha256": "116e3053a730ff241f6e8c9aaa2ebfef9caff0bcaa390218088e48018fc23aad",
+      "size": 258440,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_colors_2025/screen/bg.png",
+      "bundleName": "event/event_colors_2025/screen",
+      "sha256": "3c1e9599397ca9b2126f6b81d93f0e2d0bc315bd3412697b905c2c7f5760b0c0",
+      "size": 2838082,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_colors_2025/screen/bg-2.png",
+      "bundleName": "event/event_colors_2025/screen",
+      "sha256": "3c1e9599397ca9b2126f6b81d93f0e2d0bc315bd3412697b905c2c7f5760b0c0",
+      "size": 2838082,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_colors_2025/screen/character.png",
+      "bundleName": "event/event_colors_2025/screen",
+      "sha256": "47988d77101401730da6368fc62c50f5906709b1e4b01a303d54acbe98882de3",
+      "size": 1042626,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_colors_2025/screen/character-2.png",
+      "bundleName": "event/event_colors_2025/screen",
+      "sha256": "3a030ca05c48a6487295e5cbb38a51b00b679e91b8211a9ad7091993d147bebf",
+      "size": 988571,
+      "width": 1064,
+      "height": 1069
+    },
+    {
+      "path": "event_colors_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_colors_2025/slide/deck",
+      "sha256": "d277ab45628181ccde9ec3bd29c3ed374c61f915fa50e70bd9f41537323d57b3",
+      "size": 420328,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colors_2025/slide/top/event_01.png",
+      "bundleName": "event/event_colors_2025/slide/top",
+      "sha256": "a45a9316eccf63d2ec07491b5fb86f0bcfd8bd332fa434c4b8edd7ec8e3535a0",
+      "size": 700889,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colors_2025/slide/top/event_04.png",
+      "bundleName": "event/event_colors_2025/slide/top",
+      "sha256": "d277ab45628181ccde9ec3bd29c3ed374c61f915fa50e70bd9f41537323d57b3",
+      "size": 420328,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colors_2025/slide/top/event_02.png",
+      "bundleName": "event/event_colors_2025/slide/top",
+      "sha256": "ee57eaff1b6d1f60b15a5625cba58b0e41b73b2af013c5bc2f88ad70b1563b96",
+      "size": 533134,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_colors_2025/slide/top/event_03.png",
+      "bundleName": "event/event_colors_2025/slide/top",
+      "sha256": "759737cbaa9ab60780a236a9d9e974fa92fc0bc088deeafde27d1d364132fb2e",
+      "size": 286293,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_competitive_2025/logo/logo.png",
+      "bundleName": "event/event_competitive_2025/logo",
+      "sha256": "fe42f954c7e275cf6aab19bb92a62c467f2b7b1c1b6bfd00bd0060d506385e11",
+      "size": 161796,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_competitive_2025/logo/logo-2.png",
+      "bundleName": "event/event_competitive_2025/logo",
+      "sha256": "a2d3993852a530e25991b9c88380392ab834fbebc4651e34a65bbf3e980348f9",
+      "size": 161360,
+      "width": 532,
+      "height": 300
+    },
+    {
+      "path": "event_competitive_2025/screen/bg.png",
+      "bundleName": "event/event_competitive_2025/screen",
+      "sha256": "83c2063b67d3e9f98bb38ae316599ea3eede093451fcc7da392b31c0c56413ec",
+      "size": 2423669,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_competitive_2025/screen/character.png",
+      "bundleName": "event/event_competitive_2025/screen",
+      "sha256": "0cde3838999e65f443fda97ce1c0686a52c36154a93685ea245a0251e8d01c9a",
+      "size": 927359,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_competitive_2025/screen/bg-2.png",
+      "bundleName": "event/event_competitive_2025/screen",
+      "sha256": "83c2063b67d3e9f98bb38ae316599ea3eede093451fcc7da392b31c0c56413ec",
+      "size": 2423669,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_competitive_2025/screen/character-2.png",
+      "bundleName": "event/event_competitive_2025/screen",
+      "sha256": "357de6253b32b6340ab86769c57be98f4fb1c24ecc4bc193810517531b49b4c9",
+      "size": 890214,
+      "width": 904,
+      "height": 1122
+    },
+    {
+      "path": "event_competitive_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_competitive_2025/slide/deck",
+      "sha256": "64d5b6afbac7b9472dc95531b54884ca52d5fc258190c15893154b7561261ad6",
+      "size": 429381,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_competitive_2025/slide/top/event_03.png",
+      "bundleName": "event/event_competitive_2025/slide/top",
+      "sha256": "2d962b6e6e9749ccb9150f31b8376da69c4448295a6af441b7b87bb1ededf897",
+      "size": 302540,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_competitive_2025/slide/top/event_01.png",
+      "bundleName": "event/event_competitive_2025/slide/top",
+      "sha256": "1d37c1501d2499de919f3d971e88b645562acfe1754c3fd2f195a7043d37b496",
+      "size": 666505,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_competitive_2025/slide/top/event_02.png",
+      "bundleName": "event/event_competitive_2025/slide/top",
+      "sha256": "e84bb66a981d4491c59d293d64f3875678918d838edbd04703fdad1b897d3311",
+      "size": 492184,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_competitive_2025/slide/top/event_04.png",
+      "bundleName": "event/event_competitive_2025/slide/top",
+      "sha256": "64d5b6afbac7b9472dc95531b54884ca52d5fc258190c15893154b7561261ad6",
+      "size": 429381,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_crossing_2025/logo/logo.png",
+      "bundleName": "event/event_crossing_2025/logo",
+      "sha256": "66003ef4e3f0468673789648579ae05c23106bc4dd94e01d372f284633b42005",
+      "size": 137062,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_crossing_2025/logo/logo-2.png",
+      "bundleName": "event/event_crossing_2025/logo",
+      "sha256": "9f56ccb1bdf6d5f49576ef1ef2baa58c053815e95fe12d8b3823a9c12de5a459",
+      "size": 134433,
+      "width": 577,
+      "height": 275
+    },
+    {
+      "path": "event_crossing_2025/screen/character.png",
+      "bundleName": "event/event_crossing_2025/screen",
+      "sha256": "9208f0ed63aabf0b6fac08d51aea6b6a9eca0487442541a5f2da57075cb83b91",
+      "size": 608914,
+      "width": 667,
+      "height": 1115
+    },
+    {
+      "path": "event_crossing_2025/screen/bg.png",
+      "bundleName": "event/event_crossing_2025/screen",
+      "sha256": "ffbbdcb8422ab71f25248906ad8ff48a6164dba3b2fd1b476f6205699f8b82cd",
+      "size": 1916786,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_crossing_2025/screen/bg-2.png",
+      "bundleName": "event/event_crossing_2025/screen",
+      "sha256": "ffbbdcb8422ab71f25248906ad8ff48a6164dba3b2fd1b476f6205699f8b82cd",
+      "size": 1916786,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_crossing_2025/screen/character-2.png",
+      "bundleName": "event/event_crossing_2025/screen",
+      "sha256": "d868e9475b9e83377f2315d02a5eabd8dd8db482620dcaf03f306ad4a4e77076",
+      "size": 651355,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_crossing_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_crossing_2025/slide/deck",
+      "sha256": "98aa42587372c90835c0c6d2a82271b1848ab7b0e2eea2b1900df9faa704ca12",
+      "size": 435645,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_crossing_2025/slide/top/event_01.png",
+      "bundleName": "event/event_crossing_2025/slide/top",
+      "sha256": "62f8e338ea5bf8f724437fbed3fdd17e8369c66f567312309b3f83e41e3292c1",
+      "size": 671009,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_crossing_2025/slide/top/event_02.png",
+      "bundleName": "event/event_crossing_2025/slide/top",
+      "sha256": "7e8745931ecd67ec15d36609a7cac70a5e58b048e759db8c99354a1209415c33",
+      "size": 484097,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_crossing_2025/slide/top/event_03.png",
+      "bundleName": "event/event_crossing_2025/slide/top",
+      "sha256": "0c463eb8468a7f676a597b2b2c22d78f32340b2b1a42bac25e39343aa4ecd9a9",
+      "size": 304124,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_crossing_2025/slide/top/event_04.png",
+      "bundleName": "event/event_crossing_2025/slide/top",
+      "sha256": "98aa42587372c90835c0c6d2a82271b1848ab7b0e2eea2b1900df9faa704ca12",
+      "size": 435645,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/logo/logo.png",
+      "bundleName": "event/event_deeper_2025/logo",
+      "sha256": "4981c80eb8ed384c11504e3ca8150972f8ba6ce748191221fee8de33aa90c880",
+      "size": 199268,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_deeper_2025/logo/logo-2.png",
+      "bundleName": "event/event_deeper_2025/logo",
+      "sha256": "ebbe078f2b2cf81ba770bf6a5667a6f60df502c910ef91b2e468503c62e13cc9",
+      "size": 195745,
+      "width": 536,
+      "height": 300
+    },
+    {
+      "path": "event_deeper_2025/screen/character.png",
+      "bundleName": "event/event_deeper_2025/screen",
+      "sha256": "61d8be3ee9fc13bb1c73a4ae881eb36e5556e8f6ae5cbbd4d2f9b558024524d8",
+      "size": 533976,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_deeper_2025/screen/bg.png",
+      "bundleName": "event/event_deeper_2025/screen",
+      "sha256": "59b54020300ad8cc3bd49c4de886ceaca537c6d47d540c575192d1e5decff287",
+      "size": 2155408,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_deeper_2025/screen/character-2.png",
+      "bundleName": "event/event_deeper_2025/screen",
+      "sha256": "8f6161b8909b7b9b17e65bf8cefd6518db88343327a7067a8d78b11119b06749",
+      "size": 498922,
+      "width": 698,
+      "height": 1089
+    },
+    {
+      "path": "event_deeper_2025/screen/bg-2.png",
+      "bundleName": "event/event_deeper_2025/screen",
+      "sha256": "59b54020300ad8cc3bd49c4de886ceaca537c6d47d540c575192d1e5decff287",
+      "size": 2155408,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_deeper_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_deeper_2025/slide/deck",
+      "sha256": "0f351851a060e129458645483cee36d02d946d400636453aefc2e3ba6fb240ec",
+      "size": 851754,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_deeper_2025/slide/deck",
+      "sha256": "2aad33d8115b3437452144f1d53eb6d25aca4be7f5e88a6a589ce5ea7487db12",
+      "size": 430047,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/top/event_05.png",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "0f351851a060e129458645483cee36d02d946d400636453aefc2e3ba6fb240ec",
+      "size": 851754,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/top/event_04.png",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "14a4632631be17af45ce575f541009aeda9b589ee3523bf3e774850140e9d85a",
+      "size": 430312,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/top/event_02.png",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "478f63b265bc4b33f1be6f0ec2f6137eee1551a5350ae388056c77ebc205fdd2",
+      "size": 487352,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/top/event_01.png",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "89c3f7eecf60eae2965c3f6d77db1223ceaf13408fe8cd33fa637372b9c4c3d9",
+      "size": 647434,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_deeper_2025/slide/top/event_03.png",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "3d4c28c827dc2883a40e6e0faf961e2b63320a7a47b7fd97a24ff10a16dfc247",
+      "size": 302530,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/logo/logo.png",
+      "bundleName": "event/event_dreamview_2025/logo",
+      "sha256": "25befa56a041ce6e7a2543f35ffd26e995b07b72a9ef9c79c3ea91f9e794e9de",
+      "size": 224330,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_dreamview_2025/logo/logo-2.png",
+      "bundleName": "event/event_dreamview_2025/logo",
+      "sha256": "ca779dcc0ff48588f34498194bb1faaec5cc424e5311b689f6e34474caa36e83",
+      "size": 224149,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_dreamview_2025/screen/bg.png",
+      "bundleName": "event/event_dreamview_2025/screen",
+      "sha256": "6b30eb73e1e3a3488a7f0a0e143641d502940897ef9f91d5a74e95a610ed48cc",
+      "size": 2732916,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_dreamview_2025/screen/character.png",
+      "bundleName": "event/event_dreamview_2025/screen",
+      "sha256": "0ef29decb37e04ffd63e3e70be737859183ce8b9fbe3164e1c66d57e479fc1ea",
+      "size": 877496,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_dreamview_2025/screen/bg-2.png",
+      "bundleName": "event/event_dreamview_2025/screen",
+      "sha256": "6b30eb73e1e3a3488a7f0a0e143641d502940897ef9f91d5a74e95a610ed48cc",
+      "size": 2732916,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_dreamview_2025/screen/character-2.png",
+      "bundleName": "event/event_dreamview_2025/screen",
+      "sha256": "b3edf5de983d3cfd6582993031115ee86fbfc8284f2dd80c34ba16b41eb57dea",
+      "size": 845283,
+      "width": 984,
+      "height": 1205
+    },
+    {
+      "path": "event_dreamview_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_dreamview_2025/slide/deck",
+      "sha256": "1d061ff75d9bd8bc67957e6b3d0b76bc03341c1f0567ba15c907df721a35f28d",
+      "size": 893380,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_dreamview_2025/slide/deck",
+      "sha256": "0065f87cf284a1a076daeb2211f4538526de2c0517f931df8be87ca4a2fdb9c0",
+      "size": 429096,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/top/event_03.png",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "466320133955b741c25e166f6a7137edd719362097053800e4cbd1e7b890d1a0",
+      "size": 302534,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/top/event_01.png",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "f34a07776914bf8543d0ea2feb70155c255b5173fbd10a41eeb918cf58f2183f",
+      "size": 686242,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/top/event_05.png",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "1d061ff75d9bd8bc67957e6b3d0b76bc03341c1f0567ba15c907df721a35f28d",
+      "size": 893380,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/top/event_04.png",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "0065f87cf284a1a076daeb2211f4538526de2c0517f931df8be87ca4a2fdb9c0",
+      "size": 429096,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_dreamview_2025/slide/top/event_02.png",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "916ecca5969680d8998b9c38563125af448038875cb95b1235b6260ac05a6026",
+      "size": 506835,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_forlight_2025/logo/logo.png",
+      "bundleName": "event/event_forlight_2025/logo",
+      "sha256": "9cc087b756a4f72bd8ca16116e4e183f5d1b839a0747ffcbc3a7272b22debaa7",
+      "size": 180133,
+      "width": 600,
+      "height": 251
+    },
+    {
+      "path": "event_forlight_2025/logo/logo-2.png",
+      "bundleName": "event/event_forlight_2025/logo",
+      "sha256": "6c830b9f83593ae9602ef0bb307d15c36de8e803a0097cdfccfac784253427d0",
+      "size": 181625,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_forlight_2025/screen/character.png",
+      "bundleName": "event/event_forlight_2025/screen",
+      "sha256": "76dcaaf550353c680d02d64160ca4fa2ec84b3919c7f18b55e5e5dfeeb99b4b5",
+      "size": 860530,
+      "width": 1210,
+      "height": 1110
+    },
+    {
+      "path": "event_forlight_2025/screen/character-2.png",
+      "bundleName": "event/event_forlight_2025/screen",
+      "sha256": "7fa8477aa947659a8c227d62a38238501ec698c4b37bbfa25f00390a55bb8914",
+      "size": 886009,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_forlight_2025/screen/bg.png",
+      "bundleName": "event/event_forlight_2025/screen",
+      "sha256": "86b904dd6d89dd312ce6187f225e79b02ed0beef930e83ae506eca993965b35f",
+      "size": 3229922,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_forlight_2025/screen/bg-2.png",
+      "bundleName": "event/event_forlight_2025/screen",
+      "sha256": "86b904dd6d89dd312ce6187f225e79b02ed0beef930e83ae506eca993965b35f",
+      "size": 3229922,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_forlight_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_forlight_2025/slide/deck",
+      "sha256": "4d7c76b28ce45da950addf3b5db4d521c4771cd63be7335cffc6599d4071e99d",
+      "size": 434043,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_forlight_2025/slide/top/event_04.png",
+      "bundleName": "event/event_forlight_2025/slide/top",
+      "sha256": "4d7c76b28ce45da950addf3b5db4d521c4771cd63be7335cffc6599d4071e99d",
+      "size": 434043,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_forlight_2025/slide/top/event_01.png",
+      "bundleName": "event/event_forlight_2025/slide/top",
+      "sha256": "3cdf69af22591d900a8f5a2f66c3f1d97bb693fe7eab3f948d7a07dde751563a",
+      "size": 685830,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_forlight_2025/slide/top/event_02.png",
+      "bundleName": "event/event_forlight_2025/slide/top",
+      "sha256": "718efb33037288a633fbd8859477cb1c625c4ba4d8bd8a44b431198b68b3bd5a",
+      "size": 499094,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_forlight_2025/slide/top/event_03.png",
+      "bundleName": "event/event_forlight_2025/slide/top",
+      "sha256": "08821e83b48bd4e6eedc049d00c74cf41cc1c5e6fe119987926b2a68e5887451",
+      "size": 302539,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/logo/logo.png",
+      "bundleName": "event/event_golden_2025/logo",
+      "sha256": "5905c577b35d420ebcea61b38fbd3f69e388f25f428813903e3827cd4df1f48a",
+      "size": 188280,
+      "width": 579,
+      "height": 300
+    },
+    {
+      "path": "event_golden_2025/logo/logo-2.png",
+      "bundleName": "event/event_golden_2025/logo",
+      "sha256": "b77d6050a3d3c3e75af0ba1aad313e402e2a3a289fad0867f8ffd323017d1023",
+      "size": 188825,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_golden_2025/screen/bg.png",
+      "bundleName": "event/event_golden_2025/screen",
+      "sha256": "ae2283839ed1a689950355690ee192a7487670d40d0ae24c4b8fe24036e6c784",
+      "size": 2477387,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_golden_2025/screen/bg-2.png",
+      "bundleName": "event/event_golden_2025/screen",
+      "sha256": "ae2283839ed1a689950355690ee192a7487670d40d0ae24c4b8fe24036e6c784",
+      "size": 2477387,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_golden_2025/screen/character.png",
+      "bundleName": "event/event_golden_2025/screen",
+      "sha256": "4d1eadbb8659ce18e52497e78688b75b3a0c10f851b5f63f1cf276d86c7bc43e",
+      "size": 559851,
+      "width": 849,
+      "height": 1058
+    },
+    {
+      "path": "event_golden_2025/screen/character-2.png",
+      "bundleName": "event/event_golden_2025/screen",
+      "sha256": "7a6767d1b761555b3d1db2ed13e85e74773a74f0ad8e8235553923aff6363d48",
+      "size": 592406,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_golden_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_golden_2025/slide/deck",
+      "sha256": "8cbdad111cc541cc2211a0902ae1f0a3a87ca117aaa1efe74598e94a41913c01",
+      "size": 858809,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_golden_2025/slide/deck",
+      "sha256": "0cc8464074c3ec9019044bb3b26210a6d97781959d7c1afe99fbe6ecb79bf780",
+      "size": 409075,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/top/event_04.png",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "0cc8464074c3ec9019044bb3b26210a6d97781959d7c1afe99fbe6ecb79bf780",
+      "size": 409075,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/top/event_05.png",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "8cbdad111cc541cc2211a0902ae1f0a3a87ca117aaa1efe74598e94a41913c01",
+      "size": 858809,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/top/event_03.png",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "759737cbaa9ab60780a236a9d9e974fa92fc0bc088deeafde27d1d364132fb2e",
+      "size": 286293,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/top/event_01.png",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "b67aa07ba9ef239345ea734510fe704931305afbe96138e0787e3d2ce3b91900",
+      "size": 656151,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_golden_2025/slide/top/event_02.png",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "d8f5d337ee86d8fded2ae439fb40ceac6b5666468bcdc49ff7778cc9e2bbfbca",
+      "size": 504342,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartbeat_2025/logo/logo.png",
+      "bundleName": "event/event_heartbeat_2025/logo",
+      "sha256": "61dec7e002ea9d40b50ef8497bfddf98880289dd1dab8417b9d8803ae8eda4ad",
+      "size": 116464,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_heartbeat_2025/logo/logo-2.png",
+      "bundleName": "event/event_heartbeat_2025/logo",
+      "sha256": "71fe87a5ef9f940e24e54e44b26d50f74370211d0bca1bb125320cb7ab26df8b",
+      "size": 116194,
+      "width": 573,
+      "height": 300
+    },
+    {
+      "path": "event_heartbeat_2025/screen/bg.png",
+      "bundleName": "event/event_heartbeat_2025/screen",
+      "sha256": "b335dfcb858fa9f6e1c77d91dd8369c1c26d5bc296b0ceb89c4fb75a08cf3c05",
+      "size": 2281082,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_heartbeat_2025/screen/bg-2.png",
+      "bundleName": "event/event_heartbeat_2025/screen",
+      "sha256": "b335dfcb858fa9f6e1c77d91dd8369c1c26d5bc296b0ceb89c4fb75a08cf3c05",
+      "size": 2281082,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_heartbeat_2025/screen/character.png",
+      "bundleName": "event/event_heartbeat_2025/screen",
+      "sha256": "00cf81a429d0d99fc41aea23e22d7364849c927f285c80d1191d7fd17ff1e4e0",
+      "size": 628730,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_heartbeat_2025/screen/character-2.png",
+      "bundleName": "event/event_heartbeat_2025/screen",
+      "sha256": "190d7b1cee947e4dab1d70f0574401257cb441ef421e522c4312135d8003f216",
+      "size": 596158,
+      "width": 793,
+      "height": 904
+    },
+    {
+      "path": "event_heartbeat_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_heartbeat_2025/slide/deck",
+      "sha256": "88e17bf1b34290ff6cadc2184a5873e728c791d9067f48281bb1f39bbc0b927d",
+      "size": 415982,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartbeat_2025/slide/top/event_02.png",
+      "bundleName": "event/event_heartbeat_2025/slide/top",
+      "sha256": "33c81e410f3814bdd89b5ecd303b104a356a4f00d409e6d6b429da6ebf155801",
+      "size": 520348,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartbeat_2025/slide/top/event_01.png",
+      "bundleName": "event/event_heartbeat_2025/slide/top",
+      "sha256": "676ff909753af1f5678f54663cc02177b2459a19723877b86dea890dd25770b3",
+      "size": 648718,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartbeat_2025/slide/top/event_03.png",
+      "bundleName": "event/event_heartbeat_2025/slide/top",
+      "sha256": "2f106cc2942a82a3822977ae9ba77adc5a3e6a6d78c27dee9cb98196bd529d79",
+      "size": 284369,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartbeat_2025/slide/top/event_04.png",
+      "bundleName": "event/event_heartbeat_2025/slide/top",
+      "sha256": "88e17bf1b34290ff6cadc2184a5873e728c791d9067f48281bb1f39bbc0b927d",
+      "size": 415982,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartsmessage_2025/logo/logo.png",
+      "bundleName": "event/event_heartsmessage_2025/logo",
+      "sha256": "125f580d6cecd7ab250099ba94a670fed16d79ac3686b0a1cb5cb7e02430057e",
+      "size": 191257,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_heartsmessage_2025/logo/logo-2.png",
+      "bundleName": "event/event_heartsmessage_2025/logo",
+      "sha256": "bc01f23e3fee90a2a95fc9ac84c3d4b86adc6558b7bb83e6b44d75fd56474f05",
+      "size": 187233,
+      "width": 532,
+      "height": 298
+    },
+    {
+      "path": "event_heartsmessage_2025/screen/bg.png",
+      "bundleName": "event/event_heartsmessage_2025/screen",
+      "sha256": "55f3eb5db665874668e71501cf9fdb84be004427bbddcf7b4f2273f3ca3cefb0",
+      "size": 2618247,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_heartsmessage_2025/screen/character.png",
+      "bundleName": "event/event_heartsmessage_2025/screen",
+      "sha256": "c23ea37a03fcf6c3b84a74b60a55905324cb205fc6c9c7226e4f666bb6e0ceb0",
+      "size": 794336,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_heartsmessage_2025/screen/character-2.png",
+      "bundleName": "event/event_heartsmessage_2025/screen",
+      "sha256": "4d13d6e708771cecb6ffe31f467ef5219df14ee2e4c1759d43b3066a7d7697a6",
+      "size": 775241,
+      "width": 1281,
+      "height": 1189
+    },
+    {
+      "path": "event_heartsmessage_2025/screen/bg-2.png",
+      "bundleName": "event/event_heartsmessage_2025/screen",
+      "sha256": "55f3eb5db665874668e71501cf9fdb84be004427bbddcf7b4f2273f3ca3cefb0",
+      "size": 2618247,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_heartsmessage_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_heartsmessage_2025/slide/deck",
+      "sha256": "ea089be5f1ebfd38273c9911f296313e57006a126499abf39461450682e1e9be",
+      "size": 394979,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartsmessage_2025/slide/top/event_01.png",
+      "bundleName": "event/event_heartsmessage_2025/slide/top",
+      "sha256": "3f2bb4e2b7aaec89f79c604ee3d8f0081b70a4e30f17174a76bb4dbe077db7c4",
+      "size": 683394,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartsmessage_2025/slide/top/event_03.png",
+      "bundleName": "event/event_heartsmessage_2025/slide/top",
+      "sha256": "0c463eb8468a7f676a597b2b2c22d78f32340b2b1a42bac25e39343aa4ecd9a9",
+      "size": 304124,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartsmessage_2025/slide/top/event_02.png",
+      "bundleName": "event/event_heartsmessage_2025/slide/top",
+      "sha256": "0f5e12210bb274b0c4f8f2e24cae52078ad29ac0bbf274bf5c086508689aa532",
+      "size": 501350,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_heartsmessage_2025/slide/top/event_04.png",
+      "bundleName": "event/event_heartsmessage_2025/slide/top",
+      "sha256": "ea089be5f1ebfd38273c9911f296313e57006a126499abf39461450682e1e9be",
+      "size": 394979,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_higher_2025/logo/logo.png",
+      "bundleName": "event/event_higher_2025/logo",
+      "sha256": "30da99a1246a4424fd40d9e7057547d63ff9a799cfa56cef1be1c83076f68d70",
+      "size": 125639,
+      "width": 552,
+      "height": 300
+    },
+    {
+      "path": "event_higher_2025/logo/logo-2.png",
+      "bundleName": "event/event_higher_2025/logo",
+      "sha256": "c311f7c629dbb0327024540c621ec5c05554145397264e26f137824b83c2c374",
+      "size": 126423,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_higher_2025/screen/bg.png",
+      "bundleName": "event/event_higher_2025/screen",
+      "sha256": "c9c9f0a5f212092f409aa4076d01191ef939616b7981bb54d91ef20f511dadc9",
+      "size": 2026175,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_higher_2025/screen/character.png",
+      "bundleName": "event/event_higher_2025/screen",
+      "sha256": "b55da385875422b56c8540dbae0147ddfc95030ffc59318a15f7e3829bc00e2f",
+      "size": 771651,
+      "width": 791,
+      "height": 1167
+    },
+    {
+      "path": "event_higher_2025/screen/bg-2.png",
+      "bundleName": "event/event_higher_2025/screen",
+      "sha256": "c9c9f0a5f212092f409aa4076d01191ef939616b7981bb54d91ef20f511dadc9",
+      "size": 2026175,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_higher_2025/screen/character-2.png",
+      "bundleName": "event/event_higher_2025/screen",
+      "sha256": "93c16820fe35121f10ef77f1c796df4c61ff57051a06db5d8a6c44d9cc357eba",
+      "size": 816498,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_higher_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_higher_2025/slide/deck",
+      "sha256": "e2ef4cdc91d0d249d51799d8c3bee5e4d4922c356f2c0f17498596608c941371",
+      "size": 430689,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_higher_2025/slide/top/event_02.png",
+      "bundleName": "event/event_higher_2025/slide/top",
+      "sha256": "e45f66b77d552b2a72a9af2f0fccf72bd6d56e91fb96223288339e8388bb065c",
+      "size": 491446,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_higher_2025/slide/top/event_03.png",
+      "bundleName": "event/event_higher_2025/slide/top",
+      "sha256": "d8610ce1236ef465a18dd4f427731c5a593435e175e3a6da060e5ccb52cd95a3",
+      "size": 303578,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_higher_2025/slide/top/event_04.png",
+      "bundleName": "event/event_higher_2025/slide/top",
+      "sha256": "5378d92e074dd7cda1d2b0ea0b226e421e0b28b41c3d50eec669b45d09fcd5dd",
+      "size": 430306,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_higher_2025/slide/top/event_01.png",
+      "bundleName": "event/event_higher_2025/slide/top",
+      "sha256": "9847efd25d25f02bcf2dcb7c496fb1e333f67cbf4f234ecbd2b153a2445acefb",
+      "size": 643975,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_hope_2025/logo/logo.png",
+      "bundleName": "event/event_hope_2025/logo",
+      "sha256": "74ed9541c45f03b06ada2386ebf3a33afbd4e0c18e6ec0da6a99474ab5a8e97d",
+      "size": 155799,
+      "width": 567,
+      "height": 300
+    },
+    {
+      "path": "event_hope_2025/logo/logo-2.png",
+      "bundleName": "event/event_hope_2025/logo",
+      "sha256": "588ea63b6d6da091d3cdb5df13f2e1c7cb12e6d0e34385f11b4a3603d1584f8d",
+      "size": 157082,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_hope_2025/screen/character.png",
+      "bundleName": "event/event_hope_2025/screen",
+      "sha256": "00258ac3ac8312225df41d298e85ab37605c6eed22720df946e0e5c5ff785397",
+      "size": 561037,
+      "width": 563,
+      "height": 1128
+    },
+    {
+      "path": "event_hope_2025/screen/bg.png",
+      "bundleName": "event/event_hope_2025/screen",
+      "sha256": "2fd3d02b2a741e49c9a4ca7951bf82e151493d7c195ebad562c08bde814da837",
+      "size": 1684640,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_hope_2025/screen/bg-2.png",
+      "bundleName": "event/event_hope_2025/screen",
+      "sha256": "2fd3d02b2a741e49c9a4ca7951bf82e151493d7c195ebad562c08bde814da837",
+      "size": 1684640,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_hope_2025/screen/character-2.png",
+      "bundleName": "event/event_hope_2025/screen",
+      "sha256": "71a7822e7f33cc32daa196ecf99ef3e64c25030433e61c3535293646475ea032",
+      "size": 604225,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_hope_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_hope_2025/slide/deck",
+      "sha256": "17b7c84341daa7de145c6ce37f658496a907c74c8230805d3cd5cb4dc4167697",
+      "size": 429276,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_hope_2025/slide/top/event_03.png",
+      "bundleName": "event/event_hope_2025/slide/top",
+      "sha256": "22fa18bb489c1690864a6d3e85abdafb77e08fc953c63efb5d03e7e1c3a9d327",
+      "size": 285249,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_hope_2025/slide/top/event_02.png",
+      "bundleName": "event/event_hope_2025/slide/top",
+      "sha256": "4335ad179d4f79eca23e39eda0e3cc947adc04ca5b3e5340dd8658363861fb20",
+      "size": 501249,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_hope_2025/slide/top/event_01.png",
+      "bundleName": "event/event_hope_2025/slide/top",
+      "sha256": "b4bc55cbce4dcd4ff29eded040a5be1a74abaebd278858a3468a023014946f63",
+      "size": 628715,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_hope_2025/slide/top/event_04.png",
+      "bundleName": "event/event_hope_2025/slide/top",
+      "sha256": "17b7c84341daa7de145c6ce37f658496a907c74c8230805d3cd5cb4dc4167697",
+      "size": 429276,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_lookup_2025/logo/logo.png",
+      "bundleName": "event/event_lookup_2025/logo",
+      "sha256": "1a19ef6412226f01bda2b80783f90bf533be3c5d1e0b81ff9936d8f5adebf547",
+      "size": 167283,
+      "width": 558,
+      "height": 298
+    },
+    {
+      "path": "event_lookup_2025/logo/logo-2.png",
+      "bundleName": "event/event_lookup_2025/logo",
+      "sha256": "cbd4e65ea97a7cd2846b3b01a722602fc9dd5ce866ab382f32d6c2491ad8bb12",
+      "size": 167698,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_lookup_2025/screen/character.png",
+      "bundleName": "event/event_lookup_2025/screen",
+      "sha256": "afa21527739fb8ab6868c898a16aed9a0f6c42440399c73d4760f55cd4b75832",
+      "size": 979712,
+      "width": 1091,
+      "height": 1141
+    },
+    {
+      "path": "event_lookup_2025/screen/bg.png",
+      "bundleName": "event/event_lookup_2025/screen",
+      "sha256": "aedc8f9fcbc536707425235b7e7706a72a4067658ff446730c2d8634a17087ae",
+      "size": 2469882,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_lookup_2025/screen/bg-2.png",
+      "bundleName": "event/event_lookup_2025/screen",
+      "sha256": "aedc8f9fcbc536707425235b7e7706a72a4067658ff446730c2d8634a17087ae",
+      "size": 2469882,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_lookup_2025/screen/character-2.png",
+      "bundleName": "event/event_lookup_2025/screen",
+      "sha256": "47a773fca6aba4a7c32d8545946c2ed3fc75f371c7464215ea4ea533a2828be8",
+      "size": 1009457,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_lookup_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_lookup_2025/slide/deck",
+      "sha256": "585eb143741312ae6d078d5c2f071d6d9ec0b60471d1ccca8ae8f019dc94ae0a",
+      "size": 421168,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_lookup_2025/slide/top/event_01.png",
+      "bundleName": "event/event_lookup_2025/slide/top",
+      "sha256": "bab202b0026465f6b913ffcb719c660d7cfccb6f9d6834d81e27f4227e54ce5c",
+      "size": 648572,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_lookup_2025/slide/top/event_02.png",
+      "bundleName": "event/event_lookup_2025/slide/top",
+      "sha256": "66f04adfb37b16261e147d2f9014ca789d034981116b999c03cf6573adde6cf9",
+      "size": 521186,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_lookup_2025/slide/top/event_03.png",
+      "bundleName": "event/event_lookup_2025/slide/top",
+      "sha256": "4caa9578fe37f39ec2c192684e236aaeed9f1bd475f3789f96d62eecef013189",
+      "size": 285748,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_lookup_2025/slide/top/event_04.png",
+      "bundleName": "event/event_lookup_2025/slide/top",
+      "sha256": "585eb143741312ae6d078d5c2f071d6d9ec0b60471d1ccca8ae8f019dc94ae0a",
+      "size": 421168,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_myhero_2025/logo/logo.png",
+      "bundleName": "event/event_myhero_2025/logo",
+      "sha256": "deea051d8231bcd1f182ef8dcbea578c9a83941e0efe6d91a41f4cc3ac5cac92",
+      "size": 75296,
+      "width": 598,
+      "height": 283
+    },
+    {
+      "path": "event_myhero_2025/logo/logo-2.png",
+      "bundleName": "event/event_myhero_2025/logo",
+      "sha256": "7581321886342ebe75ae4557a6d3aa4e142a6aded5f28af8d468be72e23cd3f0",
+      "size": 75644,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_myhero_2025/screen/character.png",
+      "bundleName": "event/event_myhero_2025/screen",
+      "sha256": "8ba63c5e2c546b6326c8cfeec3eda44ff539bd741f02b92f72db577553d71d72",
+      "size": 963541,
+      "width": 1124,
+      "height": 1227
+    },
+    {
+      "path": "event_myhero_2025/screen/bg.png",
+      "bundleName": "event/event_myhero_2025/screen",
+      "sha256": "2daccaae6f2f3f547bc619182df7107053a0edf13449422c8b174e26d316f9b2",
+      "size": 2664760,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_myhero_2025/screen/bg-2.png",
+      "bundleName": "event/event_myhero_2025/screen",
+      "sha256": "2daccaae6f2f3f547bc619182df7107053a0edf13449422c8b174e26d316f9b2",
+      "size": 2664760,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_myhero_2025/screen/character-2.png",
+      "bundleName": "event/event_myhero_2025/screen",
+      "sha256": "a05391889cc017b4ce251f9208f1df95de73196432c80de3e9a444adaaaf325c",
+      "size": 987483,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_myhero_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_myhero_2025/slide/deck",
+      "sha256": "90bf96314f4bca2833277d8c694ef78be3eb0af6e5c6e00c4e994e5ad7199a3d",
+      "size": 376952,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_myhero_2025/slide/top/event_03.png",
+      "bundleName": "event/event_myhero_2025/slide/top",
+      "sha256": "78df1dfa4217dcb90f9bf70d5b5f3ece96995519ce759015184eacfdb9990457",
+      "size": 304829,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_myhero_2025/slide/top/event_04.png",
+      "bundleName": "event/event_myhero_2025/slide/top",
+      "sha256": "90bf96314f4bca2833277d8c694ef78be3eb0af6e5c6e00c4e994e5ad7199a3d",
+      "size": 376952,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_myhero_2025/slide/top/event_02.png",
+      "bundleName": "event/event_myhero_2025/slide/top",
+      "sha256": "29200a5483537eec4a6373df81a8266262149b029af3c5dbfdd8f7b68daaa4ad",
+      "size": 499649,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_myhero_2025/slide/top/event_01.png",
+      "bundleName": "event/event_myhero_2025/slide/top",
+      "sha256": "b82dd85ee262fc568af484bb8681e2d0e810b9c3be73d1815375075c235eecbd",
+      "size": 704808,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needle_2025/logo/logo.png",
+      "bundleName": "event/event_needle_2025/logo",
+      "sha256": "a0eeb1af762849ae37789705d6cfd249fe8c0fd9dc0902570fa2a7e3f7dad996",
+      "size": 176466,
+      "width": 541,
+      "height": 300
+    },
+    {
+      "path": "event_needle_2025/logo/logo-2.png",
+      "bundleName": "event/event_needle_2025/logo",
+      "sha256": "c4609bbdf94a4d8ae6cb8b81aa07cbb60e47aa85533ab08e0029933068b554f9",
+      "size": 177185,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_needle_2025/screen/bg.png",
+      "bundleName": "event/event_needle_2025/screen",
+      "sha256": "938313541063550a1a943a02ce4d7662387a75c5ebcba29fbf37778378467578",
+      "size": 2293926,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_needle_2025/screen/character.png",
+      "bundleName": "event/event_needle_2025/screen",
+      "sha256": "53516848cae8c260682ffeacd22db621ec7f4459d533968f6398a3d61b7aa71e",
+      "size": 525730,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_needle_2025/screen/bg-2.png",
+      "bundleName": "event/event_needle_2025/screen",
+      "sha256": "938313541063550a1a943a02ce4d7662387a75c5ebcba29fbf37778378467578",
+      "size": 2293926,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_needle_2025/screen/character-2.png",
+      "bundleName": "event/event_needle_2025/screen",
+      "sha256": "7edf018e8dfe47dd68b1a7b9f5bbdf9975944c6a2d69182c81e9af4c1577b05b",
+      "size": 489994,
+      "width": 669,
+      "height": 1075
+    },
+    {
+      "path": "event_needle_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_needle_2025/slide/deck",
+      "sha256": "2409395c8aff31ea557f4b9f224c71841cc17902e7e410a317c23ff1ff24105d",
+      "size": 394075,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needle_2025/slide/top/event_04.png",
+      "bundleName": "event/event_needle_2025/slide/top",
+      "sha256": "2409395c8aff31ea557f4b9f224c71841cc17902e7e410a317c23ff1ff24105d",
+      "size": 394075,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needle_2025/slide/top/event_03.png",
+      "bundleName": "event/event_needle_2025/slide/top",
+      "sha256": "8f3e5e2bca39e3baa91f1fdee8474e32175b702c874184a5c20c3689281e6fe8",
+      "size": 302542,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needle_2025/slide/top/event_01.png",
+      "bundleName": "event/event_needle_2025/slide/top",
+      "sha256": "93a564d2087f6429c6ed892a94ccfc0bf8f772079abeee7ed44eff56d0fe9d00",
+      "size": 641993,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needle_2025/slide/top/event_02.png",
+      "bundleName": "event/event_needle_2025/slide/top",
+      "sha256": "73f89dc66f7684f8bd556a30adea57d2a0bf282bb08bf9c89be682aeaa232941",
+      "size": 482591,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needlemoving_2025/logo/logo.png",
+      "bundleName": "event/event_needlemoving_2025/logo",
+      "sha256": "f54ae9ab868852750e72e8109af2b95a41682daebf48533662d80f76b328a23e",
+      "size": 227461,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_needlemoving_2025/logo/logo-2.png",
+      "bundleName": "event/event_needlemoving_2025/logo",
+      "sha256": "30768d8d74bb7cb05217416f7a31bbc83ed1c5ba2d172c41124316f529cf1014",
+      "size": 228463,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_needlemoving_2025/screen/character.png",
+      "bundleName": "event/event_needlemoving_2025/screen",
+      "sha256": "ee4af6265c31fd6e4aafe954b0324dddf35d0a2de2cb9872b471e0df212b94bd",
+      "size": 722102,
+      "width": 676,
+      "height": 1220
+    },
+    {
+      "path": "event_needlemoving_2025/screen/bg.png",
+      "bundleName": "event/event_needlemoving_2025/screen",
+      "sha256": "6a148d152a3c5c111768027d34c262eb18a72de48080937dd5b70ea53ca7afa8",
+      "size": 2065429,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_needlemoving_2025/screen/character-2.png",
+      "bundleName": "event/event_needlemoving_2025/screen",
+      "sha256": "2edecc2c6685e50cb98b87e6471249820ef929dca9f74b3801e32c207e1cf1c7",
+      "size": 764197,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_needlemoving_2025/screen/bg-2.png",
+      "bundleName": "event/event_needlemoving_2025/screen",
+      "sha256": "6a148d152a3c5c111768027d34c262eb18a72de48080937dd5b70ea53ca7afa8",
+      "size": 2065429,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_needlemoving_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_needlemoving_2025/slide/deck",
+      "sha256": "4dd865f58dd90e8f0ee493e55a3e35f54e33ebd4c9b418fb1ad9ff23bbe0334a",
+      "size": 429539,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needlemoving_2025/slide/top/event_02.png",
+      "bundleName": "event/event_needlemoving_2025/slide/top",
+      "sha256": "723645e61a82f0ec021cf1b18e45849f24ec15bde877c5c60755c5f65d310279",
+      "size": 480291,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needlemoving_2025/slide/top/event_03.png",
+      "bundleName": "event/event_needlemoving_2025/slide/top",
+      "sha256": "84396bbe1dc18fb466de13d79975a08d2a64ace68eeac94e35acecf390a9c532",
+      "size": 304942,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needlemoving_2025/slide/top/event_04.png",
+      "bundleName": "event/event_needlemoving_2025/slide/top",
+      "sha256": "4dd865f58dd90e8f0ee493e55a3e35f54e33ebd4c9b418fb1ad9ff23bbe0334a",
+      "size": 429539,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_needlemoving_2025/slide/top/event_01.png",
+      "bundleName": "event/event_needlemoving_2025/slide/top",
+      "sha256": "58ed1016eea7e0c9992f7bebe8d277404811d164d82fbb25274c2e70d6222a58",
+      "size": 662346,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_notes_2025/logo/logo.png",
+      "bundleName": "event/event_notes_2025/logo",
+      "sha256": "2b8d00a4b676f385c1046f69cff18c64fe203d403b629bda7ef7eefb66ccefba",
+      "size": 323359,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_notes_2025/logo/logo-2.png",
+      "bundleName": "event/event_notes_2025/logo",
+      "sha256": "5224550d9ade0a680d44291c1a54b6815dbe7678b21e2e22c3f67bc6c9167f27",
+      "size": 321572,
+      "width": 600,
+      "height": 292
+    },
+    {
+      "path": "event_notes_2025/screen/bg.png",
+      "bundleName": "event/event_notes_2025/screen",
+      "sha256": "acaca57850edc872b55cbbc5e5bdf0120b32d68e7c835977d5115bf676d856d7",
+      "size": 2138702,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_notes_2025/screen/bg-2.png",
+      "bundleName": "event/event_notes_2025/screen",
+      "sha256": "acaca57850edc872b55cbbc5e5bdf0120b32d68e7c835977d5115bf676d856d7",
+      "size": 2138702,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_notes_2025/screen/character.png",
+      "bundleName": "event/event_notes_2025/screen",
+      "sha256": "2b9fcfeb54a8687e7411110e452b153d371bb01a96f49f976129cfc91cc3589b",
+      "size": 805393,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_notes_2025/screen/character-2.png",
+      "bundleName": "event/event_notes_2025/screen",
+      "sha256": "30f92a7a6aa35a54c974d15093e69639e1cefae86dfa59137d277b8d67691ed1",
+      "size": 787692,
+      "width": 1246,
+      "height": 1158
+    },
+    {
+      "path": "event_notes_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_notes_2025/slide/deck",
+      "sha256": "8dc1650f2ffa547da80183e9f7fd60ad1edeb55dc39e8b0978930496d36e5fe0",
+      "size": 428510,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_notes_2025/slide/top/event_03.png",
+      "bundleName": "event/event_notes_2025/slide/top",
+      "sha256": "08821e83b48bd4e6eedc049d00c74cf41cc1c5e6fe119987926b2a68e5887451",
+      "size": 302539,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_notes_2025/slide/top/event_04.png",
+      "bundleName": "event/event_notes_2025/slide/top",
+      "sha256": "8dc1650f2ffa547da80183e9f7fd60ad1edeb55dc39e8b0978930496d36e5fe0",
+      "size": 428510,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_notes_2025/slide/top/event_02.png",
+      "bundleName": "event/event_notes_2025/slide/top",
+      "sha256": "859236d692c88ee0452e403034af4c996f484d6da81ead343d03b0cecb007bcd",
+      "size": 485833,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_notes_2025/slide/top/event_01.png",
+      "bundleName": "event/event_notes_2025/slide/top",
+      "sha256": "86b3ac68ce5b6fc54e59d334d38bbed3087f132142dad697c0f02872cb418e4c",
+      "size": 642138,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_overcome_2025/logo/logo.png",
+      "bundleName": "event/event_overcome_2025/logo",
+      "sha256": "1f2ab4ea7b203bbf6e57d1c595e6ef750ad7491c84631a53746573051a6f2f11",
+      "size": 243303,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_overcome_2025/logo/logo-2.png",
+      "bundleName": "event/event_overcome_2025/logo",
+      "sha256": "ba76674d9030214aa344127018685759ab8096caa1b312a0a699e51b912efdcf",
+      "size": 241286,
+      "width": 591,
+      "height": 300
+    },
+    {
+      "path": "event_overcome_2025/screen/bg.png",
+      "bundleName": "event/event_overcome_2025/screen",
+      "sha256": "932d6088edd6dbdd1023e79055ef4707845cb222ac789526c64ee0029d95d69a",
+      "size": 2161132,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_overcome_2025/screen/bg-2.png",
+      "bundleName": "event/event_overcome_2025/screen",
+      "sha256": "932d6088edd6dbdd1023e79055ef4707845cb222ac789526c64ee0029d95d69a",
+      "size": 2161132,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_overcome_2025/screen/character.png",
+      "bundleName": "event/event_overcome_2025/screen",
+      "sha256": "f1cf61759189d248670c6484609014b1091dc9f05addb47798629266a2d27d12",
+      "size": 1025469,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_overcome_2025/screen/character-2.png",
+      "bundleName": "event/event_overcome_2025/screen",
+      "sha256": "03ec47dc88a83d8b3f9180e649b905513435eb8f3d6650646f061b3da94eee88",
+      "size": 998908,
+      "width": 1205,
+      "height": 1166
+    },
+    {
+      "path": "event_overcome_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_overcome_2025/slide/deck",
+      "sha256": "d77f05136e7100372368278f9ef523fe78e81b574ebf6e0136364321394a88f0",
+      "size": 429655,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_overcome_2025/slide/top/event_04.png",
+      "bundleName": "event/event_overcome_2025/slide/top",
+      "sha256": "d77f05136e7100372368278f9ef523fe78e81b574ebf6e0136364321394a88f0",
+      "size": 429655,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_overcome_2025/slide/top/event_02.png",
+      "bundleName": "event/event_overcome_2025/slide/top",
+      "sha256": "a2cd0cbdf20e7a49cc4a2be7c0904681f923283983080ab22dd2aca42a0863d8",
+      "size": 500188,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_overcome_2025/slide/top/event_03.png",
+      "bundleName": "event/event_overcome_2025/slide/top",
+      "sha256": "779d371ff27b052e70b3a1953a175bfb35b26b0bd8a67d5965b5731449487dc0",
+      "size": 286461,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_overcome_2025/slide/top/event_01.png",
+      "bundleName": "event/event_overcome_2025/slide/top",
+      "sha256": "4c6a89dd2f8f30a75937631638feb7b182268ef341dc925113040a04c08df752",
+      "size": 633088,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_protagonist_2025/logo/logo.png",
+      "bundleName": "event/event_protagonist_2025/logo",
+      "sha256": "ce3cf736072b9a7ef5f07f89abe6ed14f5eb290c0eb044c8f9875b6dbc7f528c",
+      "size": 220284,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_protagonist_2025/logo/logo-2.png",
+      "bundleName": "event/event_protagonist_2025/logo",
+      "sha256": "cc94099a8fa664aff1a07842210a93e6c8e42625d6b75d24b292f7779e3891b2",
+      "size": 221317,
+      "width": 598,
+      "height": 300
+    },
+    {
+      "path": "event_protagonist_2025/screen/character.png",
+      "bundleName": "event/event_protagonist_2025/screen",
+      "sha256": "fd547db0638f56288a72f736edeec18fed785752424b131ea38a6926779c9fa3",
+      "size": 863129,
+      "width": 1038,
+      "height": 1084
+    },
+    {
+      "path": "event_protagonist_2025/screen/bg.png",
+      "bundleName": "event/event_protagonist_2025/screen",
+      "sha256": "01a5b22bb3862fa0948420f4133ab9614d937fe53053cb56f24c135dc57a1d0e",
+      "size": 2531117,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_protagonist_2025/screen/bg-2.png",
+      "bundleName": "event/event_protagonist_2025/screen",
+      "sha256": "01a5b22bb3862fa0948420f4133ab9614d937fe53053cb56f24c135dc57a1d0e",
+      "size": 2531117,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_protagonist_2025/screen/character-2.png",
+      "bundleName": "event/event_protagonist_2025/screen",
+      "sha256": "baa0b93acab3e4496b1b933956af7132af9d29c2600f9519a13881644faed923",
+      "size": 891413,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_protagonist_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_protagonist_2025/slide/deck",
+      "sha256": "0a291a2fef19c1726795e887da3c1ddda0a5a54970a7895371670dfc0ba8f9f0",
+      "size": 426154,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_protagonist_2025/slide/top/event_03.png",
+      "bundleName": "event/event_protagonist_2025/slide/top",
+      "sha256": "4caa9578fe37f39ec2c192684e236aaeed9f1bd475f3789f96d62eecef013189",
+      "size": 285748,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_protagonist_2025/slide/top/event_02.png",
+      "bundleName": "event/event_protagonist_2025/slide/top",
+      "sha256": "2c531730231e9620b4047691663be0bca4492fb7df37ee60f2057a7f38a06e8d",
+      "size": 498386,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_protagonist_2025/slide/top/event_04.png",
+      "bundleName": "event/event_protagonist_2025/slide/top",
+      "sha256": "0a291a2fef19c1726795e887da3c1ddda0a5a54970a7895371670dfc0ba8f9f0",
+      "size": 426154,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_protagonist_2025/slide/top/event_01.png",
+      "bundleName": "event/event_protagonist_2025/slide/top",
+      "sha256": "6f97635f278bce4cf2a41324cb69b28e9cf4d3f22b55096ec80b67915e8be0b1",
+      "size": 624757,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_readaloud_2025/logo/logo.png",
+      "bundleName": "event/event_readaloud_2025/logo",
+      "sha256": "a2b329b1194a63aacf9fa12b075e3eb92fe1f624a1c5c27f793493e42a239f7f",
+      "size": 291321,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_readaloud_2025/logo/logo-2.png",
+      "bundleName": "event/event_readaloud_2025/logo",
+      "sha256": "225282e4129b252358207b6b3682e65ab825d947762f8d943a79d5ef6a9d493f",
+      "size": 287546,
+      "width": 592,
+      "height": 286
+    },
+    {
+      "path": "event_readaloud_2025/screen/bg.png",
+      "bundleName": "event/event_readaloud_2025/screen",
+      "sha256": "e753003102f600143255ea2fabcd4181079680702839b1ba500b908016b7419e",
+      "size": 1853397,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_readaloud_2025/screen/bg-2.png",
+      "bundleName": "event/event_readaloud_2025/screen",
+      "sha256": "e753003102f600143255ea2fabcd4181079680702839b1ba500b908016b7419e",
+      "size": 1853397,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_readaloud_2025/screen/character.png",
+      "bundleName": "event/event_readaloud_2025/screen",
+      "sha256": "d11fcb9dc89e390eb1019eb075d3c97d0ad6aea22ef25c13dfe64b6a42ba9fee",
+      "size": 787318,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_readaloud_2025/screen/character-2.png",
+      "bundleName": "event/event_readaloud_2025/screen",
+      "sha256": "951378e80fdd1870d6a30d9ce93f4ecd6717cabff7559e50d56280d485c1826a",
+      "size": 759820,
+      "width": 1081,
+      "height": 1139
+    },
+    {
+      "path": "event_readaloud_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_readaloud_2025/slide/deck",
+      "sha256": "89eda03f80867d40f1880ffaa17b0d9c8e05951c74211c9db891d5d90083d51e",
+      "size": 388295,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_readaloud_2025/slide/top/event_03.png",
+      "bundleName": "event/event_readaloud_2025/slide/top",
+      "sha256": "35faef57b41292b9e75f12b4f139b617d39fd1821498787810bcd147ae658a93",
+      "size": 303724,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_readaloud_2025/slide/top/event_02.png",
+      "bundleName": "event/event_readaloud_2025/slide/top",
+      "sha256": "c74ac458e30bac89e9ddd17e594c96fbc5e2c3ffd70e45f6389fac9cd9c8e872",
+      "size": 501322,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_readaloud_2025/slide/top/event_04.png",
+      "bundleName": "event/event_readaloud_2025/slide/top",
+      "sha256": "89eda03f80867d40f1880ffaa17b0d9c8e05951c74211c9db891d5d90083d51e",
+      "size": 388295,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_readaloud_2025/slide/top/event_01.png",
+      "bundleName": "event/event_readaloud_2025/slide/top",
+      "sha256": "77d6fae8eb4927cd440b1360ebdc6643c4a1558b445607ae6f6d6dd8ded57bd4",
+      "size": 677173,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_strive_2025/logo/logo.png",
+      "bundleName": "event/event_strive_2025/logo",
+      "sha256": "08f9ad2f6eb8b6f73c26899b09a6bf93a3f6d8fcd25a7560e789b0d6570d641f",
+      "size": 132561,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_strive_2025/logo/logo-2.png",
+      "bundleName": "event/event_strive_2025/logo",
+      "sha256": "4c9aced8bc2b3a37550f2be0e672e8d43ac66ef683f1713d26cc67371171a124",
+      "size": 131522,
+      "width": 567,
+      "height": 269
+    },
+    {
+      "path": "event_strive_2025/screen/character.png",
+      "bundleName": "event/event_strive_2025/screen",
+      "sha256": "4719cc7edd2ddd979b325b0219fe02a6c6e28b76af1e474812139372cd402550",
+      "size": 596424,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_strive_2025/screen/bg.png",
+      "bundleName": "event/event_strive_2025/screen",
+      "sha256": "89242597364a73cea587704dc43b94a90e1f65e983c850921bae82e4a749773c",
+      "size": 2043723,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_strive_2025/screen/character-2.png",
+      "bundleName": "event/event_strive_2025/screen",
+      "sha256": "86245719b0c467686a5a9f589c03c815110b5519501de3778a4dc82b6d0b380c",
+      "size": 549264,
+      "width": 514,
+      "height": 1145
+    },
+    {
+      "path": "event_strive_2025/screen/bg-2.png",
+      "bundleName": "event/event_strive_2025/screen",
+      "sha256": "89242597364a73cea587704dc43b94a90e1f65e983c850921bae82e4a749773c",
+      "size": 2043723,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_strive_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_strive_2025/slide/deck",
+      "sha256": "deb119927af17a2b1da4a2300cca57a5166a0f011f765cecc58e3f1864fb0835",
+      "size": 436886,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_strive_2025/slide/top/event_01.png",
+      "bundleName": "event/event_strive_2025/slide/top",
+      "sha256": "6c62fc81bfc25900cb2b0ceb91d7aa7d8bd3d26a84849a9af9faaea9657a514e",
+      "size": 668755,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_strive_2025/slide/top/event_04.png",
+      "bundleName": "event/event_strive_2025/slide/top",
+      "sha256": "deb119927af17a2b1da4a2300cca57a5166a0f011f765cecc58e3f1864fb0835",
+      "size": 436886,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_strive_2025/slide/top/event_02.png",
+      "bundleName": "event/event_strive_2025/slide/top",
+      "sha256": "59859e96a4b938ee8e5fb50de259ad2155432754e420b873f7a5e60184354b11",
+      "size": 490327,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_strive_2025/slide/top/event_03.png",
+      "bundleName": "event/event_strive_2025/slide/top",
+      "sha256": "78df1dfa4217dcb90f9bf70d5b5f3ece96995519ce759015184eacfdb9990457",
+      "size": 304829,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_takeoff_2025/logo/logo.png",
+      "bundleName": "event/event_takeoff_2025/logo",
+      "sha256": "fa536b2dc172bed3bdb58c7545b31899904feb41748d9a1512a8298de56b2b90",
+      "size": 127228,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_takeoff_2025/logo/logo-2.png",
+      "bundleName": "event/event_takeoff_2025/logo",
+      "sha256": "93f9bd9141f25b7801b5fb4295c07d80dd3b6324837ffb53c719701e6a2af67c",
+      "size": 125441,
+      "width": 564,
+      "height": 273
+    },
+    {
+      "path": "event_takeoff_2025/screen/character.png",
+      "bundleName": "event/event_takeoff_2025/screen",
+      "sha256": "b6c8191bda7caef165c83453be1034934fe914be6afa4f9dfc6979690303ec6f",
+      "size": 947568,
+      "width": 801,
+      "height": 1150
+    },
+    {
+      "path": "event_takeoff_2025/screen/bg.png",
+      "bundleName": "event/event_takeoff_2025/screen",
+      "sha256": "0e2fa3e7ad602e2262653d60106c9b527cf788a461d1c64936c6a6215e9d63c4",
+      "size": 2923132,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_takeoff_2025/screen/bg-2.png",
+      "bundleName": "event/event_takeoff_2025/screen",
+      "sha256": "0e2fa3e7ad602e2262653d60106c9b527cf788a461d1c64936c6a6215e9d63c4",
+      "size": 2923132,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_takeoff_2025/screen/character-2.png",
+      "bundleName": "event/event_takeoff_2025/screen",
+      "sha256": "87eaa2d0331a837409c3534d012ee9c310d2654d96dc64f1be60bb97d3f58b2b",
+      "size": 1000552,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_takeoff_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_takeoff_2025/slide/deck",
+      "sha256": "859a82bc126d619d22d2a0f9a3a8ab842715f9d877546d68ccf4c20f3b2b0a78",
+      "size": 431335,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_takeoff_2025/slide/top/event_03.png",
+      "bundleName": "event/event_takeoff_2025/slide/top",
+      "sha256": "2eb4f837d875106633c28e9fbcab91d248fdab4759d89dc7e14f42118c3e67ca",
+      "size": 302385,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_takeoff_2025/slide/top/event_04.png",
+      "bundleName": "event/event_takeoff_2025/slide/top",
+      "sha256": "859a82bc126d619d22d2a0f9a3a8ab842715f9d877546d68ccf4c20f3b2b0a78",
+      "size": 431335,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_takeoff_2025/slide/top/event_02.png",
+      "bundleName": "event/event_takeoff_2025/slide/top",
+      "sha256": "02409b2cea1e2e43726e143471a06670cc83684769c6914eb0c3d0ac7b56af18",
+      "size": 479922,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_takeoff_2025/slide/top/event_01.png",
+      "bundleName": "event/event_takeoff_2025/slide/top",
+      "sha256": "aefa7d865686975020d9dee1fbdbdc3ff6873359e29c94a9a63bc3c21d93dd82",
+      "size": 622458,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_tomorrow_2025/logo/logo.png",
+      "bundleName": "event/event_tomorrow_2025/logo",
+      "sha256": "512b953dfa64fdef89e962d7d1ab11a4cf5d60c15b17597df01c2b112111c57a",
+      "size": 202571,
+      "width": 596,
+      "height": 300
+    },
+    {
+      "path": "event_tomorrow_2025/logo/logo-2.png",
+      "bundleName": "event/event_tomorrow_2025/logo",
+      "sha256": "068304d97b09345556f6a6b84d40eb4f82c7f65b9d9d2a2770c434ed0524c2ce",
+      "size": 202329,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_tomorrow_2025/screen/bg.png",
+      "bundleName": "event/event_tomorrow_2025/screen",
+      "sha256": "19abc4a038c86a8deaca56d72fffbdd2d8c1fb6bf38694b506ec94e2459f5daf",
+      "size": 1816310,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_tomorrow_2025/screen/character.png",
+      "bundleName": "event/event_tomorrow_2025/screen",
+      "sha256": "2c5a7f97b6c0471f0db7e095ba3c7953cd5e0ed54b01d662b9189f9cd07b4238",
+      "size": 532673,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_tomorrow_2025/screen/character-2.png",
+      "bundleName": "event/event_tomorrow_2025/screen",
+      "sha256": "e91f8473256dcacf8d9585e86d9e126bb7a12c90749960c9a2943c3bb429b49e",
+      "size": 497630,
+      "width": 586,
+      "height": 1138
+    },
+    {
+      "path": "event_tomorrow_2025/screen/bg-2.png",
+      "bundleName": "event/event_tomorrow_2025/screen",
+      "sha256": "19abc4a038c86a8deaca56d72fffbdd2d8c1fb6bf38694b506ec94e2459f5daf",
+      "size": 1816310,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_tomorrow_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_tomorrow_2025/slide/deck",
+      "sha256": "7247c7fc18a985d85a809200c39213dc7155bfabc2d493a938523787d87cd65d",
+      "size": 426904,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_tomorrow_2025/slide/top/event_01.png",
+      "bundleName": "event/event_tomorrow_2025/slide/top",
+      "sha256": "d81fa0da02cadcfe02ad345f2a59e94b770bfa6c5c9c8dbd907aae35c8482912",
+      "size": 686835,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_tomorrow_2025/slide/top/event_02.png",
+      "bundleName": "event/event_tomorrow_2025/slide/top",
+      "sha256": "ee8ff57f2c0b11d650d861f1dbf421d3930750d836231c9f8172ae1a1d54d454",
+      "size": 487382,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_tomorrow_2025/slide/top/event_04.png",
+      "bundleName": "event/event_tomorrow_2025/slide/top",
+      "sha256": "7247c7fc18a985d85a809200c39213dc7155bfabc2d493a938523787d87cd65d",
+      "size": 426904,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_tomorrow_2025/slide/top/event_03.png",
+      "bundleName": "event/event_tomorrow_2025/slide/top",
+      "sha256": "8f3e5e2bca39e3baa91f1fdee8474e32175b702c874184a5c20c3689281e6fe8",
+      "size": 302542,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_trueroute_2025/logo/logo.png",
+      "bundleName": "event/event_trueroute_2025/logo",
+      "sha256": "03dcae8df4b3584641b2c5a343500ecbded6ad467baf987f45ca84f1a0a4ce4c",
+      "size": 164456,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_trueroute_2025/logo/logo-2.png",
+      "bundleName": "event/event_trueroute_2025/logo",
+      "sha256": "69af5439c04fb88b7d3fc038875456e15f4133141f30c427a75e989400d49a8f",
+      "size": 159169,
+      "width": 570,
+      "height": 278
+    },
+    {
+      "path": "event_trueroute_2025/screen/bg.png",
+      "bundleName": "event/event_trueroute_2025/screen",
+      "sha256": "13da369908d2a64eeb81ad1f3a20007aa0dc7b833953af90c7c4b8eec1e2889d",
+      "size": 2170300,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_trueroute_2025/screen/character.png",
+      "bundleName": "event/event_trueroute_2025/screen",
+      "sha256": "8aeb8d4ab68463f72e65f2b110671df5a8e642d1420d90be005f9f1c44656bec",
+      "size": 634838,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_trueroute_2025/screen/bg-2.png",
+      "bundleName": "event/event_trueroute_2025/screen",
+      "sha256": "13da369908d2a64eeb81ad1f3a20007aa0dc7b833953af90c7c4b8eec1e2889d",
+      "size": 2170300,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_trueroute_2025/screen/character-2.png",
+      "bundleName": "event/event_trueroute_2025/screen",
+      "sha256": "eb4e2434f9ec33d3e4b515272a38069500502373836e5bccde117aee9df2c4a5",
+      "size": 593636,
+      "width": 760,
+      "height": 1043
+    },
+    {
+      "path": "event_trueroute_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_trueroute_2025/slide/deck",
+      "sha256": "96f141d961592de579b245acc2a0fe5433d0e6efe17865eb05cb05ffb5e6276f",
+      "size": 389011,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_trueroute_2025/slide/top/event_04.png",
+      "bundleName": "event/event_trueroute_2025/slide/top",
+      "sha256": "96f141d961592de579b245acc2a0fe5433d0e6efe17865eb05cb05ffb5e6276f",
+      "size": 389011,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_trueroute_2025/slide/top/event_03.png",
+      "bundleName": "event/event_trueroute_2025/slide/top",
+      "sha256": "2f106cc2942a82a3822977ae9ba77adc5a3e6a6d78c27dee9cb98196bd529d79",
+      "size": 284369,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_trueroute_2025/slide/top/event_02.png",
+      "bundleName": "event/event_trueroute_2025/slide/top",
+      "sha256": "355f6ca4b7aaa93936dd386862e16a3d70038bd3e952fc378f2b870268836d4a",
+      "size": 486384,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_trueroute_2025/slide/top/event_01.png",
+      "bundleName": "event/event_trueroute_2025/slide/top",
+      "sha256": "025b0c69769a82c7dfa6292ed35c27494f76c513995afa282f61985dd7466fe0",
+      "size": 660729,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_unsteady_2025/logo/logo.png",
+      "bundleName": "event/event_unsteady_2025/logo",
+      "sha256": "9d9f2915c1f9600ffe6ddb12f93428fd56cff4e52c7e1ad33161cbe404da4ffa",
+      "size": 162630,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_unsteady_2025/logo/logo-2.png",
+      "bundleName": "event/event_unsteady_2025/logo",
+      "sha256": "9d5a1328e42be3bee908154e9a1acf8be572f487f786ff9617f4264ba711009c",
+      "size": 161108,
+      "width": 600,
+      "height": 273
+    },
+    {
+      "path": "event_unsteady_2025/screen/bg.png",
+      "bundleName": "event/event_unsteady_2025/screen",
+      "sha256": "4ffb7d62539c717072b12ed62aa7b3f018f9a1a6e62cbbbb484f3b3f88a713e8",
+      "size": 2249603,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_unsteady_2025/screen/character.png",
+      "bundleName": "event/event_unsteady_2025/screen",
+      "sha256": "83d70725d65300071353f776256dacd8d63477c0402b23b2e2e30f0520fb4a93",
+      "size": 697982,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_unsteady_2025/screen/character-2.png",
+      "bundleName": "event/event_unsteady_2025/screen",
+      "sha256": "55a7bff0e32fd157dab28600dda148bf9372297b79f637f97f333dbadd4f78b4",
+      "size": 671660,
+      "width": 975,
+      "height": 1140
+    },
+    {
+      "path": "event_unsteady_2025/screen/bg-2.png",
+      "bundleName": "event/event_unsteady_2025/screen",
+      "sha256": "4ffb7d62539c717072b12ed62aa7b3f018f9a1a6e62cbbbb484f3b3f88a713e8",
+      "size": 2249603,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_unsteady_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_unsteady_2025/slide/deck",
+      "sha256": "66d9711ed593c55e1540e8e7b41b1292f7c460e8e80bf9bca9c485d6a9b1a6ea",
+      "size": 424667,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_unsteady_2025/slide/top/event_04.png",
+      "bundleName": "event/event_unsteady_2025/slide/top",
+      "sha256": "66d9711ed593c55e1540e8e7b41b1292f7c460e8e80bf9bca9c485d6a9b1a6ea",
+      "size": 424667,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_unsteady_2025/slide/top/event_01.png",
+      "bundleName": "event/event_unsteady_2025/slide/top",
+      "sha256": "920f0b8c67dc25a4fdb09f4eb0ffbe0389f7a172af1fcbb5b4f7de95ffb637be",
+      "size": 640394,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_unsteady_2025/slide/top/event_02.png",
+      "bundleName": "event/event_unsteady_2025/slide/top",
+      "sha256": "d035a3e7c1a97eb3b11344224105d48ba6a2d0f440220488ddfccb74f06add08",
+      "size": 479162,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_unsteady_2025/slide/top/event_03.png",
+      "bundleName": "event/event_unsteady_2025/slide/top",
+      "sha256": "e39c8ac68bf5eb9078dfd8f757172907d8a832282621e90df04f1e036d24c7dc",
+      "size": 303724,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/logo",
+      "sha256": "4aa0ea58780fae6f4e00adc688e3fb154559a9b656c8f82141c8f575217aa65e",
+      "size": 208815,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/logo",
+      "sha256": "da2968256b4c133c2475ed09a171cd9feca49f38b5abe926f46da71460b7daf4",
+      "size": 208511,
+      "width": 585,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/screen/logo.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/screen",
+      "sha256": "39c8b5181e7646e0d50d54e8536547f850e690a7b3acf16ebf56a94c4da479f5",
+      "size": 170563,
+      "width": 600,
+      "height": 297
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/screen/logo-2.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/screen",
+      "sha256": "29eb92480fc24c74da35eee1db9bd30908d6715bc42db546e2a6f3586f284320",
+      "size": 170550,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/deck",
+      "sha256": "4c5a703bb1d307e44d324bc1f9c41e87d9368530e312992c8825776a0f826c33",
+      "size": 302089,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/deck",
+      "sha256": "1c09fe7e5e8a8377f6a7f1274fe247f01896d7d67ad80268c563ac9234a77d5c",
+      "size": 553073,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/deck",
+      "sha256": "afff3268f1cd6f5261eb11b43adec604720afb205d5e8450ad6e69b2199938e8",
+      "size": 282658,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/top/event_05.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "ca7438f6e792175337d59d893fee481b5400793b0ef32ee63b9345b60cddb42d",
+      "size": 282868,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "4c5a703bb1d307e44d324bc1f9c41e87d9368530e312992c8825776a0f826c33",
+      "size": 302089,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "6a6064d720bb9246a74a60a609c149f24e818ba0154c2cb494e7e7a35a247f72",
+      "size": 521971,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "dad661c6e4eb14d99fbf2a8c6db10d34ba95e84357092b9f36d85dabfb636791",
+      "size": 368507,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_finale_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "1c09fe7e5e8a8377f6a7f1274fe247f01896d7d67ad80268c563ac9234a77d5c",
+      "size": 553073,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/logo",
+      "sha256": "26dcc4c389aec0019f8d9057ab566c552324244e6b355cc8bcf9c58aac8a11b8",
+      "size": 132363,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/logo",
+      "sha256": "4a9e32770df96f2853c3a8ba12021bd827bfa73ab354ee5a9d246ba8b2ab2456",
+      "size": 132667,
+      "width": 584,
+      "height": 298
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/deck/logo.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/deck",
+      "sha256": "b39277b9ef36fc8cbabd1a65ee5d58b54e7831042c76884d37ca52bd939d4803",
+      "size": 172554,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/deck/logo-2.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/deck",
+      "sha256": "2e631fe7563225448613aeaee738946b8fb7b73c79449987c8cc4ac2d935a55c",
+      "size": 172522,
+      "width": 599,
+      "height": 295
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "7c1fee4633669242301e345521f83451a5e8856c2b0c84241833d15dd2826b0f",
+      "size": 317852,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "a813f604a6daf8151c4ebdc4cfa0a81499971c5cf6bf1064ce308df30ddfa9cf",
+      "size": 600594,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "0905d4ee4bc1c9a734c83217fee27b170d36dec65bb037bc6570baecce12f574",
+      "size": 578146,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "78d49cd40373ccede7f133a56c0eef4411bdee321cc392fa9ae720c8ed5a4692",
+      "size": 486668,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_idol_2025/slide/top/event_05.png",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "e3a510ee03867f2283fd74fe6a62dabfab407026ab5e2bf2f30fb1dbcd5e1db4",
+      "size": 342787,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/bgm/event_02.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/bgm",
+      "sha256": "2fd64f86cece3781466a11e000eda8684a75fbab2b94c5c491d50a9632e8d1a3",
+      "size": 315377,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/bgm/event_03.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/bgm",
+      "sha256": "8579096826b8e812f03de1eea2a5cb634ef1c5f8a5bbabd83598f373f7d8730e",
+      "size": 342546,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/bgm/event_01.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/bgm",
+      "sha256": "26358db9e77b35df7b40d2bf93ff8acf4318e0e1611689bb7ee194f1a2851c02",
+      "size": 601615,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/logo",
+      "sha256": "057a3742195def776da313ebda838cc0118c3e0c70e0f5fdb98980c4444a32b4",
+      "size": 156037,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/logo",
+      "sha256": "a9d765eeaff0f3b12112af803e7275af56c676f7b7c1d1be6dbf444373418843",
+      "size": 154711,
+      "width": 531,
+      "height": 291
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/character_chapter4.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "92439ec4a05fc98231a80fb9c95633f74702a1ce1ceceb6281c241916c0bea0c",
+      "size": 1040711,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/character_chapter3.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "02f1b602ebd4e1fa3fce499b3daff265890851d98dd6b6bddc67cfee072f6e64",
+      "size": 804299,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/character_chapter2.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "b80dfe4898c0075502f63e9b1bdb746add74478833913c229d8887bf2172c015",
+      "size": 797660,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/bg.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "13469cc9ae2d43715d49a2d6856e2869629f1bd295e94fb943b699fc2d1095d2",
+      "size": 2182237,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/character_chapter1.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "761e1d0b364d84a43ee991b6e4c70062d2eb867401ef1fb55bb5b8fc6a70e8a9",
+      "size": 868410,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/screen/bg-2.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "13469cc9ae2d43715d49a2d6856e2869629f1bd295e94fb943b699fc2d1095d2",
+      "size": 2182237,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/deck",
+      "sha256": "cfc45a9c27c8af9386ae1179b7aa3e79b184c5355e4b90ad8df90bd9d668bb4d",
+      "size": 598236,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/deck",
+      "sha256": "2f9fbe7e0c73020f140c2a4b3247059e8ea8591ba99a034b811ea477f5bb6776",
+      "size": 340556,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/deck",
+      "sha256": "4032f2becb9aad9d748ee4d76ab78b88e65cb870a70a5af8d3da6baf815f8a18",
+      "size": 315008,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/top",
+      "sha256": "5e33fadcd49761a1e5d0f51d3219d724d46b8878c149169e46cb16fb000f20b4",
+      "size": 473991,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/top",
+      "sha256": "8d8d8b17c6b07168a9506089228db10701861bbbe0d729f1181ca5e2ef693c1e",
+      "size": 248358,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/top",
+      "sha256": "e322c103b162853e4bf2747466f4004cb45a8c04379051b3f51be1894bd6eb7b",
+      "size": 456029,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_lightsound_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/top",
+      "sha256": "074394afe4d70d14a15160f97e4c8b9ac0e379748527ac83c5554950e0a47211",
+      "size": 328117,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/bgm/event_wl_2nd_piapro_2025_top.wav",
+      "bundleName": "event/event_wl_2nd_piapro_2025/bgm",
+      "sha256": "fdef0f7046b1ee741337b21544b268d5934c7acf1d9e44c7126b6f3c4e06c765",
+      "size": 16771684,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/logo",
+      "sha256": "39c8b5181e7646e0d50d54e8536547f850e690a7b3acf16ebf56a94c4da479f5",
+      "size": 170563,
+      "width": 600,
+      "height": 297
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/logo",
+      "sha256": "29eb92480fc24c74da35eee1db9bd30908d6715bc42db546e2a6f3586f284320",
+      "size": 170550,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/screen/event_04.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "fc608508d8035d1f8d5f9daac4f51ac8e08f7a835ded68e768537512e97fb67e",
+      "size": 310463,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/screen/event_05.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "60386eb50bdbae850d05c5deeb5bf83570968a1b4b90ab7ebd4a8293d97cc2c0",
+      "size": 346126,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/screen/event_01.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "cc48f2c9a6a4ec97f48ec8a2e24cff29b7fa4832c06ffd7317a1d1b7512f863c",
+      "size": 583310,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/screen/event_03.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "5e48af1eaf6f7ec164dd772d0921269f12054498b5374ea5f6a06be98ef33ed3",
+      "size": 599024,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/screen/event_02.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "600f52800f67c76d92a294f5c5a06da79b58b85b64429249eb00da63c7819b15",
+      "size": 491856,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/deck",
+      "sha256": "5bda0543f3c30fad11510f2cf5ac1e09e860d027baf88b58f4bc1ce51b545c21",
+      "size": 325706,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/deck",
+      "sha256": "c800aa1f8c5197887b5c2ae8221f00a36472b0e594979fad57442d8cf0366598",
+      "size": 584903,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/deck",
+      "sha256": "8c94f77f2e2be1abb681890e713b452e70acd54bf54d086abfbf569e3c95c1ba",
+      "size": 348011,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/slide/top/logo.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/top",
+      "sha256": "9ac1728d5f9ca737f24f15424f1382713892e1f9634e6f1e1531faf5f289a3a9",
+      "size": 249384,
+      "width": 591,
+      "height": 298
+    },
+    {
+      "path": "event_wl_2nd_piapro_2025/slide/top/logo-2.png",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/top",
+      "sha256": "0d72e9d698668720b3dd8a711ce61f887c2d2b7ed00b37b66b8f0a0e93a1ebf7",
+      "size": 249906,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/logo",
+      "sha256": "b39277b9ef36fc8cbabd1a65ee5d58b54e7831042c76884d37ca52bd939d4803",
+      "size": 172554,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/logo",
+      "sha256": "2e631fe7563225448613aeaee738946b8fb7b73c79449987c8cc4ac2d935a55c",
+      "size": 172522,
+      "width": 599,
+      "height": 295
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/screen/event_03.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/screen",
+      "sha256": "7f2adfb0daed551fb029dc4a93fdd80fafb4fc4571b52fc89a7633d887f93b48",
+      "size": 346598,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/screen/event_01.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/screen",
+      "sha256": "9315bbf1a3951db6f8610246a72351189774d54eb1fedc1819b82fd3a52ea7a9",
+      "size": 612531,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/screen/event_02.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/screen",
+      "sha256": "c7daf03d36c15d0d585352fe250c1b81d6511f18058c95072b4533452fb38076",
+      "size": 315306,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/deck",
+      "sha256": "2fd64f86cece3781466a11e000eda8684a75fbab2b94c5c491d50a9632e8d1a3",
+      "size": 315377,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/deck",
+      "sha256": "8579096826b8e812f03de1eea2a5cb634ef1c5f8a5bbabd83598f373f7d8730e",
+      "size": 342546,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/deck",
+      "sha256": "26358db9e77b35df7b40d2bf93ff8acf4318e0e1611689bb7ee194f1a2851c02",
+      "size": 601615,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "cfac27815f2a786bbe23c2d5d3c2cb6759fd013d65f63cc661e77be406a4c3f5",
+      "size": 491282,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "2fd64f86cece3781466a11e000eda8684a75fbab2b94c5c491d50a9632e8d1a3",
+      "size": 315377,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "483ea549a50349ea96084515450956b3ba9f2a793cc6e72161759619e41b3f4e",
+      "size": 583160,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/top/event_05.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "8579096826b8e812f03de1eea2a5cb634ef1c5f8a5bbabd83598f373f7d8730e",
+      "size": 342546,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_schoolrefusal_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "26358db9e77b35df7b40d2bf93ff8acf4318e0e1611689bb7ee194f1a2851c02",
+      "size": 601615,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_street_2025/logo",
+      "sha256": "a27cb23f30c8c896950c139794cdc0971852cc14e4a697518bcef24470690266",
+      "size": 221574,
+      "width": 584,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_street_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_street_2025/logo",
+      "sha256": "40cda885d6a1522479d91eec2961a80a5175b4f53758feee4ad62fd0535532f1",
+      "size": 222069,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/character_chapter1.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "c71152a02873d5983b8ccb232ca1d01f055615972229aeff367e835bf05e5fe9",
+      "size": 956905,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/character_chapter4.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "88759b9be4289b87f1404cf242b0ee73989df21caf248cf1ddf04c0f6846f4be",
+      "size": 977275,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/character_chapter2.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "482d1b62ffe4561b9ea4395c31377e76fab6a7130acef540339571934ad95427",
+      "size": 888530,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/character_chapter3.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "e34c3f4617c83c1eb221f9ef0b8d733901ef09b961fd3e723b9de71a0c9547d5",
+      "size": 1159320,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/bg.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "3116a7bfe38b1dabaebd821c4f8afb49f6de516cefc0e1aa39ad1ebb9d5e9ad0",
+      "size": 3265545,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_street_2025/screen/bg-2.png",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "3116a7bfe38b1dabaebd821c4f8afb49f6de516cefc0e1aa39ad1ebb9d5e9ad0",
+      "size": 3265545,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/deck",
+      "sha256": "5e48af1eaf6f7ec164dd772d0921269f12054498b5374ea5f6a06be98ef33ed3",
+      "size": 599024,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/deck",
+      "sha256": "fc608508d8035d1f8d5f9daac4f51ac8e08f7a835ded68e768537512e97fb67e",
+      "size": 310463,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/deck",
+      "sha256": "60386eb50bdbae850d05c5deeb5bf83570968a1b4b90ab7ebd4a8293d97cc2c0",
+      "size": 346126,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "fc608508d8035d1f8d5f9daac4f51ac8e08f7a835ded68e768537512e97fb67e",
+      "size": 310463,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/top/event_05.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "60386eb50bdbae850d05c5deeb5bf83570968a1b4b90ab7ebd4a8293d97cc2c0",
+      "size": 346126,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "cc48f2c9a6a4ec97f48ec8a2e24cff29b7fa4832c06ffd7317a1d1b7512f863c",
+      "size": 583310,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "5e48af1eaf6f7ec164dd772d0921269f12054498b5374ea5f6a06be98ef33ed3",
+      "size": 599024,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_street_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "600f52800f67c76d92a294f5c5a06da79b58b85b64429249eb00da63c7819b15",
+      "size": 491856,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/bgm/logo.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/bgm",
+      "sha256": "3e929aa96bfc2c959c662eb700a6a5aac62c0368f4983457569d49490c092182",
+      "size": 136302,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/bgm/logo-2.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/bgm",
+      "sha256": "0ae97ddeece8f151a47be2ce468e639f8d7c77225ce7a467902b8fe07daa0f3f",
+      "size": 135403,
+      "width": 600,
+      "height": 254
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/logo/logo.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/logo",
+      "sha256": "9ac1728d5f9ca737f24f15424f1382713892e1f9634e6f1e1531faf5f289a3a9",
+      "size": 249384,
+      "width": 591,
+      "height": 298
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/logo/logo-2.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/logo",
+      "sha256": "0d72e9d698668720b3dd8a711ce61f887c2d2b7ed00b37b66b8f0a0e93a1ebf7",
+      "size": 249906,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/character_chapter1.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "42414eb5e25cd0921f871c12288edf4fe9792f44f3db608e1153283f44d6c021",
+      "size": 1177248,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/character_chapter2.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "68939f342eef4f8b3634a14e9fd2ad3bc5743b2b79e422af2efc1eb69b4d72aa",
+      "size": 926425,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/bg.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "6dbc06e87654e700a7cc340feafa1b3b44eb566dad5f8b07d8cb3c0fa5ac8601",
+      "size": 2665276,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/bg-2.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "6dbc06e87654e700a7cc340feafa1b3b44eb566dad5f8b07d8cb3c0fa5ac8601",
+      "size": 2665276,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/character_chapter4.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "4555a9c4669f763a7e66aa6a6ae6593496523cbce6f30f22f4a14bf9906bfe28",
+      "size": 916688,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/screen/character_chapter3.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "6949b0e63ba8c309a51a5f3faf068d74ad103680f1ae555bf4a2f0e7bc2ea61d",
+      "size": 880883,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/deck/event_03.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/deck",
+      "sha256": "7f2adfb0daed551fb029dc4a93fdd80fafb4fc4571b52fc89a7633d887f93b48",
+      "size": 346598,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/deck",
+      "sha256": "9315bbf1a3951db6f8610246a72351189774d54eb1fedc1819b82fd3a52ea7a9",
+      "size": 612531,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/deck/event_02.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/deck",
+      "sha256": "c7daf03d36c15d0d585352fe250c1b81d6511f18058c95072b4533452fb38076",
+      "size": 315306,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/top/event_02.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "792d49c07d539fecef97521edc3671ac85310e20edeb841216c28d6ff720ac58",
+      "size": 486735,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/top/event_01.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "330a02e896586484641601941fe66ccad71f371179b09f2aa67fb91f1c089945",
+      "size": 576133,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/top/event_05.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "7f2adfb0daed551fb029dc4a93fdd80fafb4fc4571b52fc89a7633d887f93b48",
+      "size": 346598,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/top/event_04.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "75da2317828d62f6e81128750434184044785148208cd929eaba35b87d39e3a8",
+      "size": 314881,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_wl_2nd_themepark_2025/slide/top/event_03.png",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "9315bbf1a3951db6f8610246a72351189774d54eb1fedc1819b82fd3a52ea7a9",
+      "size": 612531,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_yourshine_2025/bgm/event_yourshine_2025_top.wav",
+      "bundleName": "event/event_yourshine_2025/bgm",
+      "sha256": "454e81cfd741d36c316f599b2c8e5e1460d6ea6c0a5525dded531143294f4e41",
+      "size": 9525676,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "event_yourshine_2025/logo/logo.png",
+      "bundleName": "event/event_yourshine_2025/logo",
+      "sha256": "36aaf25179636aad4b8e256f843bd48e481d7e588a5a4bc13031f457f74ac9e1",
+      "size": 175203,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "event_yourshine_2025/logo/logo-2.png",
+      "bundleName": "event/event_yourshine_2025/logo",
+      "sha256": "e8d00517ae26494f2268c98b91ea474c53eb611ea3491c35fc97b3b24428c894",
+      "size": 174244,
+      "width": 546,
+      "height": 286
+    },
+    {
+      "path": "event_yourshine_2025/screen/character.png",
+      "bundleName": "event/event_yourshine_2025/screen",
+      "sha256": "49cf5031803c6c4b8f3ae50102d2077d5c16ec6de9cf09cb947629fb3f9bb251",
+      "size": 729099,
+      "width": 1600,
+      "height": 1260
+    },
+    {
+      "path": "event_yourshine_2025/screen/character-2.png",
+      "bundleName": "event/event_yourshine_2025/screen",
+      "sha256": "4973c0828dd469f4a5936bf7040b558357a4bc58e4d575454e2c4aa463ad0592",
+      "size": 686879,
+      "width": 661,
+      "height": 1137
+    },
+    {
+      "path": "event_yourshine_2025/screen/bg.png",
+      "bundleName": "event/event_yourshine_2025/screen",
+      "sha256": "340066a4524f88c0f6f02673011dbf47e1f7e35f9f304746292e358bd1affd30",
+      "size": 2113238,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_yourshine_2025/screen/bg-2.png",
+      "bundleName": "event/event_yourshine_2025/screen",
+      "sha256": "340066a4524f88c0f6f02673011dbf47e1f7e35f9f304746292e358bd1affd30",
+      "size": 2113238,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event_yourshine_2025/slide/deck/event_01.png",
+      "bundleName": "event/event_yourshine_2025/slide/deck",
+      "sha256": "9dd361853e39955fe189a278e1673ef9c7849729e51f7e091cda1ef9e61e6b1c",
+      "size": 393744,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_yourshine_2025/slide/top/event_02.png",
+      "bundleName": "event/event_yourshine_2025/slide/top",
+      "sha256": "d674e0f05b4432f02b697f97557fd623264a57b33f13c5d0675465abd03d58db",
+      "size": 509079,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_yourshine_2025/slide/top/event_04.png",
+      "bundleName": "event/event_yourshine_2025/slide/top",
+      "sha256": "9dd361853e39955fe189a278e1673ef9c7849729e51f7e091cda1ef9e61e6b1c",
+      "size": 393744,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_yourshine_2025/slide/top/event_03.png",
+      "bundleName": "event/event_yourshine_2025/slide/top",
+      "sha256": "8bded24732d78e756a8c3d305bc77bccfbab26bdf8825dbb1a5fadfebf8bdf18",
+      "size": 302538,
+      "width": 1224,
+      "height": 744
+    },
+    {
+      "path": "event_yourshine_2025/slide/top/event_01.png",
+      "bundleName": "event/event_yourshine_2025/slide/top",
+      "sha256": "006e693a1f7e260d1a8699145189bf3232005ad0ee46d1d41daafccfaad213c4",
+      "size": 700295,
+      "width": 1224,
+      "height": 744
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/event/event_celebrate_2025/bgm",
+      "bundleName": "event/event_celebrate_2025/bgm",
+      "sha256": "7cce8a11b60ede875c408bc27bd53fa68de5b1a8e78d5a9a2f05180eee75cecd",
+      "size": 1316647
+    },
+    {
+      "path": "bundles/event/event_celebrate_2025/logo",
+      "bundleName": "event/event_celebrate_2025/logo",
+      "sha256": "d9798aa16d0528e829636b08db75d173e2518699caf95bebd8b6116be710a714",
+      "size": 51669
+    },
+    {
+      "path": "bundles/event/event_celebrate_2025/screen",
+      "bundleName": "event/event_celebrate_2025/screen",
+      "sha256": "23c44c32740dee290a7c1439e3a5b87e7dbc7e0359d6e3d3c76b2bf4d925fbb0",
+      "size": 1397628
+    },
+    {
+      "path": "bundles/event/event_celebrate_2025/slide/deck",
+      "bundleName": "event/event_celebrate_2025/slide/deck",
+      "sha256": "23ee1885c9756ccc575b60c46762aff01833be1774f457efaa6734b6c5f2a4bc",
+      "size": 422067
+    },
+    {
+      "path": "bundles/event/event_celebrate_2025/slide/top",
+      "bundleName": "event/event_celebrate_2025/slide/top",
+      "sha256": "e80464ea6071aabe13e596d6f3b7ceffb1e4c39209f2fe478d482e81a44309b9",
+      "size": 939721
+    },
+    {
+      "path": "bundles/event/event_cheerfutest2_2025/logo",
+      "bundleName": "event/event_cheerfutest2_2025/logo",
+      "sha256": "92bec5f1e5811b16fe369bf62ff3600d7b4f1c98910de90459d256c1d765ff78",
+      "size": 18809
+    },
+    {
+      "path": "bundles/event/event_cheerfutest2_2025/screen",
+      "bundleName": "event/event_cheerfutest2_2025/screen",
+      "sha256": "e00987668615ea187e7730a5c68b603e63aab241b0a4049d53966dfbb37911b8",
+      "size": 607966
+    },
+    {
+      "path": "bundles/event/event_cheerfutest2_2025/slide/deck",
+      "bundleName": "event/event_cheerfutest2_2025/slide/deck",
+      "sha256": "69b27d81af06c173da243892b16833ac52255860815dff33856e6f7f8d10469c",
+      "size": 129767
+    },
+    {
+      "path": "bundles/event/event_cheerfutest2_2025/slide/top",
+      "bundleName": "event/event_cheerfutest2_2025/slide/top",
+      "sha256": "c0050ae2500e6d47156ece47c4afde6575e713c6b8c2310c73428170c665e353",
+      "size": 400792
+    },
+    {
+      "path": "bundles/event/event_cheerfutest2_2025/team_image",
+      "bundleName": "event/event_cheerfutest2_2025/team_image",
+      "sha256": "73cdbd858cfc9903581125f35d7ec74eb63ee0ab612fe273c12439721d50cfda",
+      "size": 11457
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/bgm",
+      "bundleName": "event/event_cheerfutest_2025/bgm",
+      "sha256": "e525ce1a8700cca3cf7a0117904d656f57b4cfac9d9ac69dd317be4d50ab2d2b",
+      "size": 1419209
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/logo",
+      "bundleName": "event/event_cheerfutest_2025/logo",
+      "sha256": "8467f74ce022fd5115891afc9f016767840ce106282df3b49f509653b98fbad1",
+      "size": 18802
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/screen",
+      "bundleName": "event/event_cheerfutest_2025/screen",
+      "sha256": "a59d15868d990bbdca397851e15d72005b5f3c385449c4c2137d829ff39514ad",
+      "size": 607975
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/slide/deck",
+      "bundleName": "event/event_cheerfutest_2025/slide/deck",
+      "sha256": "5bf4d30d86528860c4e9fed9911a48d1ca81bfb6d5e0a876290492633cc3b63f",
+      "size": 130252
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/slide/top",
+      "bundleName": "event/event_cheerfutest_2025/slide/top",
+      "sha256": "f643f234a7e0224aec9869170d5b9271c325503d867a32f979ab391d72aee3b8",
+      "size": 401611
+    },
+    {
+      "path": "bundles/event/event_cheerfutest_2025/team_image",
+      "bundleName": "event/event_cheerfutest_2025/team_image",
+      "sha256": "1a1eacf1108127f1a952a155d94731d444cf3f5753087a606b1fae12514028d8",
+      "size": 11482
+    },
+    {
+      "path": "bundles/event/event_cheerheart_2025/bgm",
+      "bundleName": "event/event_cheerheart_2025/bgm",
+      "sha256": "dc3afa00a4f0f9fb4e98b93708e648c03e325fa1e6a4bcf48cc023890284aa9f",
+      "size": 940249
+    },
+    {
+      "path": "bundles/event/event_cheerheart_2025/logo",
+      "bundleName": "event/event_cheerheart_2025/logo",
+      "sha256": "7e3ac4e23572985711f87e2e0e96a702ec1141785622e2682d155819d521bb19",
+      "size": 36525
+    },
+    {
+      "path": "bundles/event/event_cheerheart_2025/screen",
+      "bundleName": "event/event_cheerheart_2025/screen",
+      "sha256": "0d427ebc37fff7e684931d02426e78b4f8bd9244f863c0b14994729bcc5bb781",
+      "size": 1348222
+    },
+    {
+      "path": "bundles/event/event_cheerheart_2025/slide/deck",
+      "bundleName": "event/event_cheerheart_2025/slide/deck",
+      "sha256": "adfb945b4e3645f55b18447ac01a1d4c009568e8954d2228c2e606cdfff9e130",
+      "size": 156895
+    },
+    {
+      "path": "bundles/event/event_cheerheart_2025/slide/top",
+      "bundleName": "event/event_cheerheart_2025/slide/top",
+      "sha256": "55574dcb7aebcd1c0a8147ac4c8126b5dad8a3de72c2881f13a5f2d75b6a7901",
+      "size": 680896
+    },
+    {
+      "path": "bundles/event/event_choicesfuture_2025/bgm",
+      "bundleName": "event/event_choicesfuture_2025/bgm",
+      "sha256": "4ed510cc8cf3f5e21d837d05542003986372147878493dcdb8a4ec31bfc06059",
+      "size": 912509
+    },
+    {
+      "path": "bundles/event/event_choicesfuture_2025/logo",
+      "bundleName": "event/event_choicesfuture_2025/logo",
+      "sha256": "63f1804ef0d773ff8e2dc8b5ed8a7ba5e232059dc18851c5f2e5ba97370d0454",
+      "size": 40511
+    },
+    {
+      "path": "bundles/event/event_choicesfuture_2025/screen",
+      "bundleName": "event/event_choicesfuture_2025/screen",
+      "sha256": "3ba0573a4f454b527232631e834cb4e50c42e9f4c3c6101064d1aa670cd46191",
+      "size": 1152181
+    },
+    {
+      "path": "bundles/event/event_choicesfuture_2025/slide/deck",
+      "bundleName": "event/event_choicesfuture_2025/slide/deck",
+      "sha256": "2f7cab1b9beecb4ac8d03a219821d49bdffb60d4e5160f0f21b1945c24e8cfcb",
+      "size": 158120
+    },
+    {
+      "path": "bundles/event/event_choicesfuture_2025/slide/top",
+      "bundleName": "event/event_choicesfuture_2025/slide/top",
+      "sha256": "c1de8147b8409e78efd69b9c6dbbcd5c0522d92b5e8b24b0b82b54c7c1ecef4a",
+      "size": 681992
+    },
+    {
+      "path": "bundles/event/event_colorcross_2025/bgm",
+      "bundleName": "event/event_colorcross_2025/bgm",
+      "sha256": "1fda78f999bff95dac3aaa8d3ba62810baefb77683486f4d28b20d9ece474a4a",
+      "size": 1126858
+    },
+    {
+      "path": "bundles/event/event_colorcross_2025/logo",
+      "bundleName": "event/event_colorcross_2025/logo",
+      "sha256": "c27faf0b67bd2b912dfbf832073e0a6f62825b7b1ac580edfea8ba6366ead4fd",
+      "size": 58293
+    },
+    {
+      "path": "bundles/event/event_colorcross_2025/screen",
+      "bundleName": "event/event_colorcross_2025/screen",
+      "sha256": "8d29846dbfbb1180fd2a2c265e510487b227a45e0c3aada8b56ddfd97f2f502b",
+      "size": 1281785
+    },
+    {
+      "path": "bundles/event/event_colorcross_2025/slide/deck",
+      "bundleName": "event/event_colorcross_2025/slide/deck",
+      "sha256": "999df996ea96b203bd235ae971e3c4174863e51fbbd2037a91f9d9cd1dd07e13",
+      "size": 156499
+    },
+    {
+      "path": "bundles/event/event_colorcross_2025/slide/top",
+      "bundleName": "event/event_colorcross_2025/slide/top",
+      "sha256": "a374299929f5bad4f62e607ca55643ff85a3d56477beb1e758b65a35b6059fb1",
+      "size": 676653
+    },
+    {
+      "path": "bundles/event/event_colors_2025/bgm",
+      "bundleName": "event/event_colors_2025/bgm",
+      "sha256": "0655862529cd7aa75b1b4bd8888cabdd73892d38f44ad62f2cc691c10c84f48a",
+      "size": 907674
+    },
+    {
+      "path": "bundles/event/event_colors_2025/logo",
+      "bundleName": "event/event_colors_2025/logo",
+      "sha256": "5978642edef15f497d87fd1d5aeb8f02dfddd1d4363da287e9bf613928c1c6c3",
+      "size": 68655
+    },
+    {
+      "path": "bundles/event/event_colors_2025/screen",
+      "bundleName": "event/event_colors_2025/screen",
+      "sha256": "c87f3dbcf1fdf541b44605fa6faa815a6412167892a6dc7495bd0ae7bf40e197",
+      "size": 1343065
+    },
+    {
+      "path": "bundles/event/event_colors_2025/slide/deck",
+      "bundleName": "event/event_colors_2025/slide/deck",
+      "sha256": "39abc34615ac6ec926d3fed4533fb60f9e5ecdbd62d6be9ca85993b4cf8e87af",
+      "size": 154002
+    },
+    {
+      "path": "bundles/event/event_colors_2025/slide/top",
+      "bundleName": "event/event_colors_2025/slide/top",
+      "sha256": "6f0471482f1d4e74f718ed8b46e2ff6fc665a083af7b0786abdfe248e824c3b0",
+      "size": 676533
+    },
+    {
+      "path": "bundles/event/event_competitive_2025/bgm",
+      "bundleName": "event/event_competitive_2025/bgm",
+      "sha256": "3e5b8c7594d9720adef42345036fda54d6267b44abe3a1df843c488bf2991ecf",
+      "size": 1019794
+    },
+    {
+      "path": "bundles/event/event_competitive_2025/logo",
+      "bundleName": "event/event_competitive_2025/logo",
+      "sha256": "cb2cb19a88b7ff6edf391a0866f168a548fadc27089589853f884580df138960",
+      "size": 49009
+    },
+    {
+      "path": "bundles/event/event_competitive_2025/screen",
+      "bundleName": "event/event_competitive_2025/screen",
+      "sha256": "3eb54e2f1d7995ba1671021964c878cebd7b86e6c3355d7aa39e0abd09d5ee43",
+      "size": 1319258
+    },
+    {
+      "path": "bundles/event/event_competitive_2025/slide/deck",
+      "bundleName": "event/event_competitive_2025/slide/deck",
+      "sha256": "42aba2c1962c6c795a2bb0f40ca317ad507b77c2f3e9c8744bea7748bbac84d9",
+      "size": 156707
+    },
+    {
+      "path": "bundles/event/event_competitive_2025/slide/top",
+      "bundleName": "event/event_competitive_2025/slide/top",
+      "sha256": "4c63744dd30015cf9045ad31a9a66ddb2352b1c73c17aafc12450baa1f418666",
+      "size": 679839
+    },
+    {
+      "path": "bundles/event/event_crossing_2025/bgm",
+      "bundleName": "event/event_crossing_2025/bgm",
+      "sha256": "477c14aa732c03ed1721aa372ad0ff4cf7c94f8938b45d3bd3e9bf943eaa1403",
+      "size": 2316516
+    },
+    {
+      "path": "bundles/event/event_crossing_2025/logo",
+      "bundleName": "event/event_crossing_2025/logo",
+      "sha256": "30b6c2806628a81122a3709eacc2a594cdcd5dd8543fbb2e0e748f927d5a9173",
+      "size": 42958
+    },
+    {
+      "path": "bundles/event/event_crossing_2025/screen",
+      "bundleName": "event/event_crossing_2025/screen",
+      "sha256": "1feb94ccb2c68da1978689e119d7d8915f272c5e9e530180b9f0055a5e4b37e0",
+      "size": 1237923
+    },
+    {
+      "path": "bundles/event/event_crossing_2025/slide/deck",
+      "bundleName": "event/event_crossing_2025/slide/deck",
+      "sha256": "bb7928e42afac21c6cf66eb60f7962d7e274a74c774695c2cab1f2e3a5ffdd92",
+      "size": 157497
+    },
+    {
+      "path": "bundles/event/event_crossing_2025/slide/top",
+      "bundleName": "event/event_crossing_2025/slide/top",
+      "sha256": "8084b8f0de6858e27b2c3e8db28f83d1b278ee98a083b92b366f8f21aaab2e5a",
+      "size": 676166
+    },
+    {
+      "path": "bundles/event/event_deeper_2025/bgm",
+      "bundleName": "event/event_deeper_2025/bgm",
+      "sha256": "d9a3d02f5c6b99f8ed891f5b919eaf5bbb5b992e01b67b611801d2b5441914c0",
+      "size": 758870
+    },
+    {
+      "path": "bundles/event/event_deeper_2025/logo",
+      "bundleName": "event/event_deeper_2025/logo",
+      "sha256": "38213513ef76367f37f2fa8d240738ba1a093fd20d48f70a04301b9851219d3d",
+      "size": 68583
+    },
+    {
+      "path": "bundles/event/event_deeper_2025/screen",
+      "bundleName": "event/event_deeper_2025/screen",
+      "sha256": "9ca9a62f07b09d2057a62d84df4d632d655d7ae9a8622153cc23fb54786b5796",
+      "size": 1252377
+    },
+    {
+      "path": "bundles/event/event_deeper_2025/slide/deck",
+      "bundleName": "event/event_deeper_2025/slide/deck",
+      "sha256": "aaf357c57e944beeae3d9cdf01d9713f8dd63e8ef1b899296c97d2492c313261",
+      "size": 427337
+    },
+    {
+      "path": "bundles/event/event_deeper_2025/slide/top",
+      "bundleName": "event/event_deeper_2025/slide/top",
+      "sha256": "8573381cb7c4b5993400bc44c53eba62b96a1f55997380f215c9ed536ae69477",
+      "size": 950535
+    },
+    {
+      "path": "bundles/event/event_dreamview_2025/bgm",
+      "bundleName": "event/event_dreamview_2025/bgm",
+      "sha256": "43d84c1a08b2dc1c634f4b9b83d906674990d5608f4513ad081177b58db93800",
+      "size": 1212515
+    },
+    {
+      "path": "bundles/event/event_dreamview_2025/logo",
+      "bundleName": "event/event_dreamview_2025/logo",
+      "sha256": "df5a3ee7ead8c04b453671c06c981973ad3ae50dbabdcb29427c4e1d3d7c4bc3",
+      "size": 73960
+    },
+    {
+      "path": "bundles/event/event_dreamview_2025/screen",
+      "bundleName": "event/event_dreamview_2025/screen",
+      "sha256": "4d237bf4b403792330225a72d3caa6dd16a684626f49c74b2f21635706feff81",
+      "size": 1352367
+    },
+    {
+      "path": "bundles/event/event_dreamview_2025/slide/deck",
+      "bundleName": "event/event_dreamview_2025/slide/deck",
+      "sha256": "156d39d2c0b4ea0b1d8bd5623518cd35f0b07721ef5960770097af082e5fcba5",
+      "size": 433345
+    },
+    {
+      "path": "bundles/event/event_dreamview_2025/slide/top",
+      "bundleName": "event/event_dreamview_2025/slide/top",
+      "sha256": "998f8365eb5f7c56c10e274b28c0a77aecbc6a8c901aa6353bf8c4894736169d",
+      "size": 958961
+    },
+    {
+      "path": "bundles/event/event_forlight_2025/bgm",
+      "bundleName": "event/event_forlight_2025/bgm",
+      "sha256": "17ba40ec5a83c747ad9f9f7c2daf51450203df90a2881d66cbb0a5d93d6851a5",
+      "size": 878099
+    },
+    {
+      "path": "bundles/event/event_forlight_2025/logo",
+      "bundleName": "event/event_forlight_2025/logo",
+      "sha256": "033177c4ce049ca26920e89648afe3a9ef9f257feeddf18db0ee9f2773a3f989",
+      "size": 52382
+    },
+    {
+      "path": "bundles/event/event_forlight_2025/screen",
+      "bundleName": "event/event_forlight_2025/screen",
+      "sha256": "17fcf9f18febdbe2753bd180988c6bdd60c15b2d4e7c5420843281d29d404ebc",
+      "size": 1313130
+    },
+    {
+      "path": "bundles/event/event_forlight_2025/slide/deck",
+      "bundleName": "event/event_forlight_2025/slide/deck",
+      "sha256": "b43aaf1ad72981207c62452615f73fd1aa32c59e233d31265f8e4da80e7bf4d1",
+      "size": 156952
+    },
+    {
+      "path": "bundles/event/event_forlight_2025/slide/top",
+      "bundleName": "event/event_forlight_2025/slide/top",
+      "sha256": "3637974226631ceab49426a5f8f5840183cb1ccb5e17c6717d9ca87e47d16630",
+      "size": 678744
+    },
+    {
+      "path": "bundles/event/event_golden_2025/bgm",
+      "bundleName": "event/event_golden_2025/bgm",
+      "sha256": "a7f948e6ede48eebae1a52109305c01c56934074f06d9cbf7c4aa9073780dc79",
+      "size": 969497
+    },
+    {
+      "path": "bundles/event/event_golden_2025/logo",
+      "bundleName": "event/event_golden_2025/logo",
+      "sha256": "8646ab6f272833f242d889d92789aa586830a6e0da99c1eb87558780d108c611",
+      "size": 60989
+    },
+    {
+      "path": "bundles/event/event_golden_2025/screen",
+      "bundleName": "event/event_golden_2025/screen",
+      "sha256": "6d17880b7fde7fc0e38b59786e9122f52df6479d0bad5d664656e4a73eeaf8f7",
+      "size": 1282681
+    },
+    {
+      "path": "bundles/event/event_golden_2025/slide/deck",
+      "bundleName": "event/event_golden_2025/slide/deck",
+      "sha256": "e1620759f9faf7b657dd2dffcca07fb657d86a55dddf53114bcd1c6a372f8a0f",
+      "size": 432788
+    },
+    {
+      "path": "bundles/event/event_golden_2025/slide/top",
+      "bundleName": "event/event_golden_2025/slide/top",
+      "sha256": "7570768dcebafdcd77aac55c04190377df6ea73a8d4ea6f2f696f4bb02bbce3b",
+      "size": 957439
+    },
+    {
+      "path": "bundles/event/event_heartbeat_2025/bgm",
+      "bundleName": "event/event_heartbeat_2025/bgm",
+      "sha256": "c00b12d028ce63af467fd6ab1c768c28508952bfd18c03c30fc26dbc66588b9d",
+      "size": 1238297
+    },
+    {
+      "path": "bundles/event/event_heartbeat_2025/logo",
+      "bundleName": "event/event_heartbeat_2025/logo",
+      "sha256": "64822e9c33f255a6d40c88170d4481c90e155e541816108e6434edfb329d81da",
+      "size": 47772
+    },
+    {
+      "path": "bundles/event/event_heartbeat_2025/screen",
+      "bundleName": "event/event_heartbeat_2025/screen",
+      "sha256": "12f2b2f34c863d814c0e23eabdded6620e9faa7792ab4069763936173d6d44b1",
+      "size": 1194887
+    },
+    {
+      "path": "bundles/event/event_heartbeat_2025/slide/deck",
+      "bundleName": "event/event_heartbeat_2025/slide/deck",
+      "sha256": "57ebacaae5b670ead3853221895a163b7b4b4cffa4b52471d2bbab01fa9981ec",
+      "size": 153296
+    },
+    {
+      "path": "bundles/event/event_heartbeat_2025/slide/top",
+      "bundleName": "event/event_heartbeat_2025/slide/top",
+      "sha256": "49f574d78a31431dc074301d31210b907916a0acac44d10598b9529a2e403225",
+      "size": 677119
+    },
+    {
+      "path": "bundles/event/event_heartsmessage_2025/bgm",
+      "bundleName": "event/event_heartsmessage_2025/bgm",
+      "sha256": "8a2fc2c905d515ba464cd39b619d21f6fc15331f9459beb0b53c48eec93a7676",
+      "size": 1345226
+    },
+    {
+      "path": "bundles/event/event_heartsmessage_2025/logo",
+      "bundleName": "event/event_heartsmessage_2025/logo",
+      "sha256": "3a2408b9ceaac0c2b8bae26564f3c11d67df97d3c1455a2d8fd91ae2e3f9bbaa",
+      "size": 59887
+    },
+    {
+      "path": "bundles/event/event_heartsmessage_2025/screen",
+      "bundleName": "event/event_heartsmessage_2025/screen",
+      "sha256": "0caba27e1268222ec1d4effa90de20a64073bf892ae464b7594fec6bc7d13444",
+      "size": 1285861
+    },
+    {
+      "path": "bundles/event/event_heartsmessage_2025/slide/deck",
+      "bundleName": "event/event_heartsmessage_2025/slide/deck",
+      "sha256": "2e06dd4851a67a795e3d7f0809983ea678e99f45c286a9eaeb5550db60525855",
+      "size": 148866
+    },
+    {
+      "path": "bundles/event/event_heartsmessage_2025/slide/top",
+      "bundleName": "event/event_heartsmessage_2025/slide/top",
+      "sha256": "e4e440b45cb5faab65b6af6a8ae77beccf9f39fd8d58a4b717ba987894c40d30",
+      "size": 673111
+    },
+    {
+      "path": "bundles/event/event_higher_2025/bgm",
+      "bundleName": "event/event_higher_2025/bgm",
+      "sha256": "db65b9a9c9ccf6e0aa25c05f3db28ff5c54f7a2b2c52cb72af9b172eaa1ad89a",
+      "size": 1125093
+    },
+    {
+      "path": "bundles/event/event_higher_2025/logo",
+      "bundleName": "event/event_higher_2025/logo",
+      "sha256": "29ab8762d097265e58ed57e84f1dfd6572a844d4a190785af12af188698e7826",
+      "size": 44898
+    },
+    {
+      "path": "bundles/event/event_higher_2025/screen",
+      "bundleName": "event/event_higher_2025/screen",
+      "sha256": "aee540c8fd529291e961f13dd332740ad82eb8f0356dae4b3b29ced6eedf5be7",
+      "size": 1272725
+    },
+    {
+      "path": "bundles/event/event_higher_2025/slide/deck",
+      "bundleName": "event/event_higher_2025/slide/deck",
+      "sha256": "2693942a31c5d92639facee5e95d8bbc13149c1aa3ef9d90208111914c64da83",
+      "size": 156728
+    },
+    {
+      "path": "bundles/event/event_higher_2025/slide/top",
+      "bundleName": "event/event_higher_2025/slide/top",
+      "sha256": "3e2cbada0afd35a91f4f8e70bd4a239c3ebfea7b8d0d05a362e63725911b2dcf",
+      "size": 681225
+    },
+    {
+      "path": "bundles/event/event_hope_2025/bgm",
+      "bundleName": "event/event_hope_2025/bgm",
+      "sha256": "21b1d50db8ee8784016d97624a4cd30281412e2656c0b8887d57e3f447f6be29",
+      "size": 1337140
+    },
+    {
+      "path": "bundles/event/event_hope_2025/logo",
+      "bundleName": "event/event_hope_2025/logo",
+      "sha256": "67d66c8aac82894c6d81fcdf3d3c4430885f7325685220b41cf5a14472569906",
+      "size": 53158
+    },
+    {
+      "path": "bundles/event/event_hope_2025/screen",
+      "bundleName": "event/event_hope_2025/screen",
+      "sha256": "b470f4c01d701fb08b69268556ef7ec1201cb91352611f3fcd4d173919e12158",
+      "size": 1172221
+    },
+    {
+      "path": "bundles/event/event_hope_2025/slide/deck",
+      "bundleName": "event/event_hope_2025/slide/deck",
+      "sha256": "a22ba4c6b58b47f8712a90b4fb06e352358c76c2eb276217c0136f61bace5da5",
+      "size": 155199
+    },
+    {
+      "path": "bundles/event/event_hope_2025/slide/top",
+      "bundleName": "event/event_hope_2025/slide/top",
+      "sha256": "3fa629c8d2aba2c186cc5b603c4ee51ac4304a4f0cd74a177ffac8688dbc0f93",
+      "size": 675092
+    },
+    {
+      "path": "bundles/event/event_lookup_2025/bgm",
+      "bundleName": "event/event_lookup_2025/bgm",
+      "sha256": "049769a7c29db309b693d521992abb697bf4d9155654cfdf26b29d6fa9465f08",
+      "size": 1024171
+    },
+    {
+      "path": "bundles/event/event_lookup_2025/logo",
+      "bundleName": "event/event_lookup_2025/logo",
+      "sha256": "426dccc152e1661a24b094d776d1e4fae4108523ce1f25e2b879f43040ae42f0",
+      "size": 56193
+    },
+    {
+      "path": "bundles/event/event_lookup_2025/screen",
+      "bundleName": "event/event_lookup_2025/screen",
+      "sha256": "0b130f037c6ba65056f0628ba8f6d7a932fb62556fc44d4cb1897a8de524709a",
+      "size": 1406918
+    },
+    {
+      "path": "bundles/event/event_lookup_2025/slide/deck",
+      "bundleName": "event/event_lookup_2025/slide/deck",
+      "sha256": "f7b68b15c4c0422af8c623ad9d453d256f6f78e7a9fbcd95c3e90a8afed9dcb5",
+      "size": 153639
+    },
+    {
+      "path": "bundles/event/event_lookup_2025/slide/top",
+      "bundleName": "event/event_lookup_2025/slide/top",
+      "sha256": "4f05fea1533d2b5ef518b3baef45942a387494e1209c8622c0911b26ec56a18d",
+      "size": 676047
+    },
+    {
+      "path": "bundles/event/event_myhero_2025/bgm",
+      "bundleName": "event/event_myhero_2025/bgm",
+      "sha256": "e737f5ea5ff341fc02d8c3768d59c787b496796eba152560fdaa18158d44a65b",
+      "size": 961833
+    },
+    {
+      "path": "bundles/event/event_myhero_2025/logo",
+      "bundleName": "event/event_myhero_2025/logo",
+      "sha256": "820cb41aebd67a7810a62e049323f51d4e6d7b216dab2521aa5a00f97071a396",
+      "size": 33780
+    },
+    {
+      "path": "bundles/event/event_myhero_2025/screen",
+      "bundleName": "event/event_myhero_2025/screen",
+      "sha256": "6e491d6c1d20cd27ac340bc872d31dfbf02945116d2eeb2902136dcbc5d5d59e",
+      "size": 1416437
+    },
+    {
+      "path": "bundles/event/event_myhero_2025/slide/deck",
+      "bundleName": "event/event_myhero_2025/slide/deck",
+      "sha256": "3cd602157fa4e346c35cb4b0838b84af2da65e08a983f93998a3a424db6afb07",
+      "size": 142118
+    },
+    {
+      "path": "bundles/event/event_myhero_2025/slide/top",
+      "bundleName": "event/event_myhero_2025/slide/top",
+      "sha256": "503d312c50042bf2a3a17f423fd0f99c325b114f23672d9f42aa1d60360b8d18",
+      "size": 666060
+    },
+    {
+      "path": "bundles/event/event_needle_2025/bgm",
+      "bundleName": "event/event_needle_2025/bgm",
+      "sha256": "b9937c4ff5361807660060e5eb99dac4caa2dc074f7f17d2f4d082be8b10cd25",
+      "size": 1306612
+    },
+    {
+      "path": "bundles/event/event_needle_2025/logo",
+      "bundleName": "event/event_needle_2025/logo",
+      "sha256": "3c9fb411161212c2d32d62c68ea511e53171bdc6e939136539eaf2a1d49ecc3d",
+      "size": 54061
+    },
+    {
+      "path": "bundles/event/event_needle_2025/screen",
+      "bundleName": "event/event_needle_2025/screen",
+      "sha256": "f7b8f2af8be1e014add56a7f768dd62e4fcca1ad61f77d72e7eea697880e9402",
+      "size": 1185809
+    },
+    {
+      "path": "bundles/event/event_needle_2025/slide/deck",
+      "bundleName": "event/event_needle_2025/slide/deck",
+      "sha256": "9a0da00985e9c17bd1f5927faa281c99fc0358c76241a5b9fcb1e9cca4f5bc95",
+      "size": 148278
+    },
+    {
+      "path": "bundles/event/event_needle_2025/slide/top",
+      "bundleName": "event/event_needle_2025/slide/top",
+      "sha256": "d88ac5085d8648bab2ac2618818f1028baa66cd12b6f99afa940f2063e26ccfa",
+      "size": 671318
+    },
+    {
+      "path": "bundles/event/event_needlemoving_2025/bgm",
+      "bundleName": "event/event_needlemoving_2025/bgm",
+      "sha256": "331167354caf881512a2ae7e93e9cc6be54940e904e26a678115f3b7ac809595",
+      "size": 695332
+    },
+    {
+      "path": "bundles/event/event_needlemoving_2025/logo",
+      "bundleName": "event/event_needlemoving_2025/logo",
+      "sha256": "d8503b8fc9107b3964647b7ac69a4d025d26f60e5c216d0272468d5e0687b613",
+      "size": 67396
+    },
+    {
+      "path": "bundles/event/event_needlemoving_2025/screen",
+      "bundleName": "event/event_needlemoving_2025/screen",
+      "sha256": "cca98384ee88e69dcb470e9988d95513a303372fa6e892f081aa3be6079e8390",
+      "size": 1238033
+    },
+    {
+      "path": "bundles/event/event_needlemoving_2025/slide/deck",
+      "bundleName": "event/event_needlemoving_2025/slide/deck",
+      "sha256": "baaecc332204d341c4077a3db10636007894ad3e15988c4868a35c00b600c6c4",
+      "size": 157363
+    },
+    {
+      "path": "bundles/event/event_needlemoving_2025/slide/top",
+      "bundleName": "event/event_needlemoving_2025/slide/top",
+      "sha256": "ee7fe1b623c94518e99b14d7fc494078d510dc08b10de3298d86fa9a52876e0e",
+      "size": 678383
+    },
+    {
+      "path": "bundles/event/event_notes_2025/bgm",
+      "bundleName": "event/event_notes_2025/bgm",
+      "sha256": "5d2b7e2b56310f112f39a55767224299b446b5bcb123aee5202698e94872ede8",
+      "size": 919961
+    },
+    {
+      "path": "bundles/event/event_notes_2025/logo",
+      "bundleName": "event/event_notes_2025/logo",
+      "sha256": "5b7c0b8bdef312b6d33b06622b37efb0e6da39fbd5e8f23db395436dec4feae3",
+      "size": 76034
+    },
+    {
+      "path": "bundles/event/event_notes_2025/screen",
+      "bundleName": "event/event_notes_2025/screen",
+      "sha256": "a412cb7e896db721f4ba6be275d212d86bd3bf249124ccc22fbfb302d9f1f30b",
+      "size": 1271476
+    },
+    {
+      "path": "bundles/event/event_notes_2025/slide/deck",
+      "bundleName": "event/event_notes_2025/slide/deck",
+      "sha256": "ec78f4e20b4c9db07fef003e7bd5ff2cd0101ecebf43b73bbe3242eac98a112a",
+      "size": 156085
+    },
+    {
+      "path": "bundles/event/event_notes_2025/slide/top",
+      "bundleName": "event/event_notes_2025/slide/top",
+      "sha256": "cf6720036503b3ac2cfcb9bd3bfac7187dfd5ab9bd1ac9bcc82db56d836bfe21",
+      "size": 678826
+    },
+    {
+      "path": "bundles/event/event_overcome_2025/bgm",
+      "bundleName": "event/event_overcome_2025/bgm",
+      "sha256": "02f5feba2fc9901b1765ee349dcb8aec7a8fc1adae51476d86bbc0f5181e0849",
+      "size": 1203620
+    },
+    {
+      "path": "bundles/event/event_overcome_2025/logo",
+      "bundleName": "event/event_overcome_2025/logo",
+      "sha256": "bc0b13465a0a36da4414fd2acfa56bca99b05acde2d962c80b0a37396bcdc777",
+      "size": 71128
+    },
+    {
+      "path": "bundles/event/event_overcome_2025/screen",
+      "bundleName": "event/event_overcome_2025/screen",
+      "sha256": "58ace7665726cc030cbb518efefb5e5c72e2e4991fe1d71e8129276b28ab9091",
+      "size": 1392903
+    },
+    {
+      "path": "bundles/event/event_overcome_2025/slide/deck",
+      "bundleName": "event/event_overcome_2025/slide/deck",
+      "sha256": "831819204b76b9bf2f182558a35378a6a3138a4866ee215298f1b734723968ad",
+      "size": 156236
+    },
+    {
+      "path": "bundles/event/event_overcome_2025/slide/top",
+      "bundleName": "event/event_overcome_2025/slide/top",
+      "sha256": "b22ce72f8804856ec7c9440bc6e294583494b8cb34e4bc0be9ca00f5657a4271",
+      "size": 679493
+    },
+    {
+      "path": "bundles/event/event_protagonist_2025/bgm",
+      "bundleName": "event/event_protagonist_2025/bgm",
+      "sha256": "0480faf344a17b9acf607fde1d2f2af73d7285dde5c626d62539b20ea78b5fdc",
+      "size": 1145420
+    },
+    {
+      "path": "bundles/event/event_protagonist_2025/logo",
+      "bundleName": "event/event_protagonist_2025/logo",
+      "sha256": "a1f7289f1c446356fbdc37eda2b7e8d775cac63822c8e21e51af6e43cd57936f",
+      "size": 64543
+    },
+    {
+      "path": "bundles/event/event_protagonist_2025/screen",
+      "bundleName": "event/event_protagonist_2025/screen",
+      "sha256": "29fb4ee1cfc06dac4bbd38314543c2e9945fce6c4e49194023c5d33cc8b646b4",
+      "size": 1342517
+    },
+    {
+      "path": "bundles/event/event_protagonist_2025/slide/deck",
+      "bundleName": "event/event_protagonist_2025/slide/deck",
+      "sha256": "98ca2d9598cbc247a8230c9fc2695a32552ae64a7d5b22eaad53d264800ac30b",
+      "size": 154647
+    },
+    {
+      "path": "bundles/event/event_protagonist_2025/slide/top",
+      "bundleName": "event/event_protagonist_2025/slide/top",
+      "sha256": "694e5f8d46a9f32e270d02da1ff08c3ef8d71a03aa1dc6358fb1ade27054b145",
+      "size": 676608
+    },
+    {
+      "path": "bundles/event/event_readaloud_2025/bgm",
+      "bundleName": "event/event_readaloud_2025/bgm",
+      "sha256": "85171381b0aaf2a80ab56c5ac50405c35dd9ab67e748e7841857ec3e47a5148d",
+      "size": 1590631
+    },
+    {
+      "path": "bundles/event/event_readaloud_2025/logo",
+      "bundleName": "event/event_readaloud_2025/logo",
+      "sha256": "a00f9e6932e10c8aa5faf465b4471a79495e5c0b1068014a1c26bf15d950a2d3",
+      "size": 72807
+    },
+    {
+      "path": "bundles/event/event_readaloud_2025/screen",
+      "bundleName": "event/event_readaloud_2025/screen",
+      "sha256": "5b566dd4ae78c6f33392f90c4071a71e176491bf5b6af6bb27c0bbdd5cd3ca3e",
+      "size": 1286989
+    },
+    {
+      "path": "bundles/event/event_readaloud_2025/slide/deck",
+      "bundleName": "event/event_readaloud_2025/slide/deck",
+      "sha256": "040244a810cbbbc22c9cba0b8bc43f411a0f6381b83a79f6db6a52bdb0ec650a",
+      "size": 148069
+    },
+    {
+      "path": "bundles/event/event_readaloud_2025/slide/top",
+      "bundleName": "event/event_readaloud_2025/slide/top",
+      "sha256": "47501da58fda524290525629b5c6eb4f3627c6c6d8b133a4fc9c6b5476b1655a",
+      "size": 672082
+    },
+    {
+      "path": "bundles/event/event_strive_2025/bgm",
+      "bundleName": "event/event_strive_2025/bgm",
+      "sha256": "bdadb7a3502248ed299fba69714aedef56fadc0ea5403bff899f98f9bbdbe34f",
+      "size": 688613
+    },
+    {
+      "path": "bundles/event/event_strive_2025/logo",
+      "bundleName": "event/event_strive_2025/logo",
+      "sha256": "7378a1af91baaf731b713d3fc12ea81979c41cd4d5621111559805dacc004584",
+      "size": 43815
+    },
+    {
+      "path": "bundles/event/event_strive_2025/screen",
+      "bundleName": "event/event_strive_2025/screen",
+      "sha256": "12719f79370567e099a1a9d4ead889d551dbe9687759dd8db8fa2f22a03ddf16",
+      "size": 1202141
+    },
+    {
+      "path": "bundles/event/event_strive_2025/slide/deck",
+      "bundleName": "event/event_strive_2025/slide/deck",
+      "sha256": "2d714d0233e8b6e04a0206dd2beafac6df43a4bc2338c8f0dc1f6350c6f4e784",
+      "size": 158271
+    },
+    {
+      "path": "bundles/event/event_strive_2025/slide/top",
+      "bundleName": "event/event_strive_2025/slide/top",
+      "sha256": "ea95779e94876ae942291c365d6a622f2cd5fc183d0162c34aed75788abf5eec",
+      "size": 681450
+    },
+    {
+      "path": "bundles/event/event_takeoff_2025/bgm",
+      "bundleName": "event/event_takeoff_2025/bgm",
+      "sha256": "971c97cab6dac69212e0d2165385c4cdb332673b70ec0fe7bc51278173b6810e",
+      "size": 812112
+    },
+    {
+      "path": "bundles/event/event_takeoff_2025/logo",
+      "bundleName": "event/event_takeoff_2025/logo",
+      "sha256": "8e4701c96a1dca6a3be48b4d090b6674253f48621790097720f02335f2d5c865",
+      "size": 46660
+    },
+    {
+      "path": "bundles/event/event_takeoff_2025/screen",
+      "bundleName": "event/event_takeoff_2025/screen",
+      "sha256": "cf70bbc0b61aad3fe7ade64a0a2411a1294b302b83322fdc8ed11ccf80c6775b",
+      "size": 1341279
+    },
+    {
+      "path": "bundles/event/event_takeoff_2025/slide/deck",
+      "bundleName": "event/event_takeoff_2025/slide/deck",
+      "sha256": "c55f3696302a1b48e15d62e8c708246373868ba6a7d0dc619caea5a5a4768bac",
+      "size": 156651
+    },
+    {
+      "path": "bundles/event/event_takeoff_2025/slide/top",
+      "bundleName": "event/event_takeoff_2025/slide/top",
+      "sha256": "b7416d9099a6818c9148497f63abf9a46a1f429f163afcfb84b90913e28f4da8",
+      "size": 677901
+    },
+    {
+      "path": "bundles/event/event_tomorrow_2025/bgm",
+      "bundleName": "event/event_tomorrow_2025/bgm",
+      "sha256": "2984e13a89d209ae4da6c61cba4bf19452f785c6c75add7d9ecdfb46aa58eea9",
+      "size": 1479544
+    },
+    {
+      "path": "bundles/event/event_tomorrow_2025/logo",
+      "bundleName": "event/event_tomorrow_2025/logo",
+      "sha256": "01e99226bafbf77588648d221ab1a94bdc9284150c16afb1d100ac34ad079041",
+      "size": 73001
+    },
+    {
+      "path": "bundles/event/event_tomorrow_2025/screen",
+      "bundleName": "event/event_tomorrow_2025/screen",
+      "sha256": "b5c2d4925ab4395474c121dce1a13126787d821210f57149805973f5ff8bb734",
+      "size": 1169659
+    },
+    {
+      "path": "bundles/event/event_tomorrow_2025/slide/deck",
+      "bundleName": "event/event_tomorrow_2025/slide/deck",
+      "sha256": "09fb422be8fab0b49be75040ce7821e3d5f3ab978f56c20e529c916932d9d159",
+      "size": 155692
+    },
+    {
+      "path": "bundles/event/event_tomorrow_2025/slide/top",
+      "bundleName": "event/event_tomorrow_2025/slide/top",
+      "sha256": "134c10411b3b1dff85c310267f9e24e8b1d8d525de66272ac66835a73ff1770a",
+      "size": 676303
+    },
+    {
+      "path": "bundles/event/event_trueroute_2025/bgm",
+      "bundleName": "event/event_trueroute_2025/bgm",
+      "sha256": "da3339c904a8ecbd48fd765087cc2da7ab3601b4bada26ba7d572fe03a857d78",
+      "size": 1159330
+    },
+    {
+      "path": "bundles/event/event_trueroute_2025/logo",
+      "bundleName": "event/event_trueroute_2025/logo",
+      "sha256": "108429fbd2c1cd419b34986f1a44721dec4610fab71aef08a5e40d088a4ede62",
+      "size": 65693
+    },
+    {
+      "path": "bundles/event/event_trueroute_2025/screen",
+      "bundleName": "event/event_trueroute_2025/screen",
+      "sha256": "2565d546652f43f4cb856e17b33e9aaceaa4f062254b7ea12248f2660c2208fb",
+      "size": 1163856
+    },
+    {
+      "path": "bundles/event/event_trueroute_2025/slide/deck",
+      "bundleName": "event/event_trueroute_2025/slide/deck",
+      "sha256": "15f7dfdf2c5d70b0094479887a8fbb90348cce8421beb975e1960c0349d98c66",
+      "size": 145915
+    },
+    {
+      "path": "bundles/event/event_trueroute_2025/slide/top",
+      "bundleName": "event/event_trueroute_2025/slide/top",
+      "sha256": "2e84eb3a75426a120eab6d39b3995cb5d559e597ff4df6ac88ce847e9d8c7c52",
+      "size": 659632
+    },
+    {
+      "path": "bundles/event/event_unsteady_2025/bgm",
+      "bundleName": "event/event_unsteady_2025/bgm",
+      "sha256": "47d1fb8c57d506b3361910867501bb13471830adc83d77691297949d7566754b",
+      "size": 1020367
+    },
+    {
+      "path": "bundles/event/event_unsteady_2025/logo",
+      "bundleName": "event/event_unsteady_2025/logo",
+      "sha256": "581d73d2783f2bd2b71af15739dceccd1844ccb85a38968916f08e36e5ef2cf0",
+      "size": 58947
+    },
+    {
+      "path": "bundles/event/event_unsteady_2025/screen",
+      "bundleName": "event/event_unsteady_2025/screen",
+      "sha256": "1bd17f4671f2c91a1bd9ad1ca726894d55b21d2d1cf996f4e62ee79a1fbd8e84",
+      "size": 1282097
+    },
+    {
+      "path": "bundles/event/event_unsteady_2025/slide/deck",
+      "bundleName": "event/event_unsteady_2025/slide/deck",
+      "sha256": "c35bfd112143a2f3f182f885b7d66dbc16929bd6b5f570264e45e3ace47445bc",
+      "size": 155726
+    },
+    {
+      "path": "bundles/event/event_unsteady_2025/slide/top",
+      "bundleName": "event/event_unsteady_2025/slide/top",
+      "sha256": "826baab8d352d575c4efc3005b29161e746de5755df915ff8d148cdf4fe29939",
+      "size": 674894
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_finale_2025/bgm",
+      "bundleName": "event/event_wl_2nd_finale_2025/bgm",
+      "sha256": "bcfd1009d12fede46aed4a4795043c5d819f6c397c8a1de4e60ea3335e6dd51b",
+      "size": 1352182
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_finale_2025/logo",
+      "bundleName": "event/event_wl_2nd_finale_2025/logo",
+      "sha256": "2f76ff17096118728fc41c0c400463ac35a0f73042a10704acb18c9754611914",
+      "size": 65569
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_finale_2025/screen",
+      "bundleName": "event/event_wl_2nd_finale_2025/screen",
+      "sha256": "7305a1ed1437dadb838c3bb312a5639affd2baabe8466f3d237a2462fc6e59f9",
+      "size": 1320577
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_finale_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/deck",
+      "sha256": "b842c8987203238025e5f3ab38a20c4bc142b2d297638bbbe643a9883fbb71ef",
+      "size": 431371
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_finale_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_finale_2025/slide/top",
+      "sha256": "297b96222fd218344a34f9118f00485fec3e97ed78ab67aeb849497fa2a3a778",
+      "size": 769349
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_idol_2025/bgm",
+      "bundleName": "event/event_wl_2nd_idol_2025/bgm",
+      "sha256": "08ef26878f93a5643dac9a9c9d2cd83ce4eb4b714c6103a0409f48da2b89c9e7",
+      "size": 1536626
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_idol_2025/logo",
+      "bundleName": "event/event_wl_2nd_idol_2025/logo",
+      "sha256": "af8e477cfbfa098f7f3776f3a9b6ec11439ec2fdb0e2e0dd3bf9bd1545589d77",
+      "size": 51797
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_idol_2025/screen",
+      "bundleName": "event/event_wl_2nd_idol_2025/screen",
+      "sha256": "5fae975b6420ed7cfc288a521b74d243fefd166d7706a25530209ce4fc666144",
+      "size": 2510024
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_idol_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/deck",
+      "sha256": "62e68c1b03b2b298bc92be0f285259040285903598e8eccc9837df261f1d6cb8",
+      "size": 448388
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_idol_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_idol_2025/slide/top",
+      "sha256": "0f4b55a3c4d37dbfb35c0fa6f57d3560b3dc24af5dc73c660a99397ab5ac59fb",
+      "size": 820732
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_lightsound_2025/bgm",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/bgm",
+      "sha256": "0061ab3bf2e1eb6047f4d934076152dd328eff6337f0b3bdb57b7ed4078aa736",
+      "size": 2029050
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_lightsound_2025/logo",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/logo",
+      "sha256": "4656c0434c9ff2cc635bf3e10f94a96e4428c41e20724fb891dcf4454ed39b3d",
+      "size": 48064
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_lightsound_2025/screen",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/screen",
+      "sha256": "7c3e5f3794527b5fe4a82a76e716439b9f0e8495cbea9aa25307a773fc640a1f",
+      "size": 2029663
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_lightsound_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/deck",
+      "sha256": "816d5489f669202ad1c638e46b7273ad3576dee6c6e0044266463e58fed720a4",
+      "size": 448245
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_lightsound_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_lightsound_2025/slide/top",
+      "sha256": "94311656f3043dc3b11adc4f9c2118dddfb88378d1d96f1b178e33657b93414f",
+      "size": 822178
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_piapro_2025/bgm",
+      "bundleName": "event/event_wl_2nd_piapro_2025/bgm",
+      "sha256": "d014c10339ea8c28712d11c8388ec6e0b71421f805c07c74ce8035f59dd914bb",
+      "size": 1398042
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_piapro_2025/logo",
+      "bundleName": "event/event_wl_2nd_piapro_2025/logo",
+      "sha256": "f940ee7b3d0af7e40ade6bf8b6502f6df8af69937373f7a1734725d4c5913a01",
+      "size": 59208
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_piapro_2025/screen",
+      "bundleName": "event/event_wl_2nd_piapro_2025/screen",
+      "sha256": "3a1e8b18c612bdaa7c10585a85d2840189c7d27938721b3b050e30a22b5bec51",
+      "size": 3032416
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_piapro_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/deck",
+      "sha256": "108afacad64fdfb3bb7273bd036537f6847252271f786cec8c9c6b019881946d",
+      "size": 449163
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_piapro_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_piapro_2025/slide/top",
+      "sha256": "eadbc7f6082856c3dc8a47ed77a0f4ec838fad9f364789563723474b9e0cd120",
+      "size": 848915
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_schoolrefusal_2025/bgm",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/bgm",
+      "sha256": "1d9692cc7b776c1dd032af451323b1f773fcc25f90782e9ec3bc47a595e46f7e",
+      "size": 1581255
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_schoolrefusal_2025/logo",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/logo",
+      "sha256": "ca3a9949ba467ea07d5dac2a8971e0be5a26a9db715e949e010a043cd44c3ad1",
+      "size": 58530
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_schoolrefusal_2025/screen",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/screen",
+      "sha256": "c8727921ca013455ee1cc1bd02ce7c153158672b585c8b27cd68ccdf4ac4a0ab",
+      "size": 2102008
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_schoolrefusal_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/deck",
+      "sha256": "251010844a8b736cd99b47fc8134c41344e8ac621d20eeed9e67c76ce74ecffd",
+      "size": 448238
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_schoolrefusal_2025/slide/top",
+      "sha256": "939674133a150df687a974e3fc7576004caf55d2fe49bad1feb334ce94303db1",
+      "size": 820724
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_street_2025/bgm",
+      "bundleName": "event/event_wl_2nd_street_2025/bgm",
+      "sha256": "a131e9c6815b26730c883c4f3fa4010b6abcf4c91d4cd02539b0c0ed68f0e133",
+      "size": 1346817
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_street_2025/logo",
+      "bundleName": "event/event_wl_2nd_street_2025/logo",
+      "sha256": "5d1223d4ff9d2e321395bd5707db23b0ca3bf61bce6cd93ff0e981ed15c049dc",
+      "size": 61873
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_street_2025/screen",
+      "bundleName": "event/event_wl_2nd_street_2025/screen",
+      "sha256": "3033f6bb94cc12a5418e9cdd10e59ed1ae81b7cc0917f23a89f5ab60bc1bc36c",
+      "size": 2282922
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_street_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/deck",
+      "sha256": "ecc2b28f76441027e7162f2f2df6e85f1ff62e89d5c0d5b9bd20feefea50c995",
+      "size": 449752
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_street_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_street_2025/slide/top",
+      "sha256": "786c232933da1228f65df03c06ba36c81c16eeb0bab7d36ac225968a1f1bcec4",
+      "size": 821342
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_themepark_2025/bgm",
+      "bundleName": "event/event_wl_2nd_themepark_2025/bgm",
+      "sha256": "1e3b9117d11236dc9e05020a3e21f6ba7721708bde658d83ce1d59e77cdd9b25",
+      "size": 1039547
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_themepark_2025/logo",
+      "bundleName": "event/event_wl_2nd_themepark_2025/logo",
+      "sha256": "42855f95173cc65eb3a50baa57e29b46483e970a8afea10512318eaa4013b3f2",
+      "size": 67320
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_themepark_2025/screen",
+      "bundleName": "event/event_wl_2nd_themepark_2025/screen",
+      "sha256": "30023cd577ac2e22dea235e5e3d3ea5eeb4bf8bc8d34c4f4df9acc68340abc62",
+      "size": 2224922
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_themepark_2025/slide/deck",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/deck",
+      "sha256": "3f6e43992326620af1ba62f262e0b287ac4cdb292a1249eec64ace313fa61df4",
+      "size": 450576
+    },
+    {
+      "path": "bundles/event/event_wl_2nd_themepark_2025/slide/top",
+      "bundleName": "event/event_wl_2nd_themepark_2025/slide/top",
+      "sha256": "7b86679fa6988d2d6605ee632d7297ec4d4efd4a71808bc8f68a1c29fd596e0c",
+      "size": 821510
+    },
+    {
+      "path": "bundles/event/event_yourshine_2025/bgm",
+      "bundleName": "event/event_yourshine_2025/bgm",
+      "sha256": "04f533d56c5b0e47604b64f37cd8a78cf8614e8b3ef5d2191023bb9d04832865",
+      "size": 798293
+    },
+    {
+      "path": "bundles/event/event_yourshine_2025/logo",
+      "bundleName": "event/event_yourshine_2025/logo",
+      "sha256": "da98a7533de55ccc1f68416a137244bc8fb0e6cf87d6001ded153c1874a36c83",
+      "size": 48149
+    },
+    {
+      "path": "bundles/event/event_yourshine_2025/screen",
+      "bundleName": "event/event_yourshine_2025/screen",
+      "sha256": "7b95022c5f194671cedc1bcd795879a3650b625fcdce843fa16f567b78d504dc",
+      "size": 1220727
+    },
+    {
+      "path": "bundles/event/event_yourshine_2025/slide/deck",
+      "bundleName": "event/event_yourshine_2025/slide/deck",
+      "sha256": "f7ba8fd6bf74343491e69f5da117e2fe9ec5842027b10becef93f5fe45b94e13",
+      "size": 148331
+    },
+    {
+      "path": "bundles/event/event_yourshine_2025/slide/top",
+      "bundleName": "event/event_yourshine_2025/slide/top",
+      "sha256": "7ed5f391a69dab3a847b940671bda99f6a2fdb2b539f9332718efde17679bdd8",
+      "size": 671896
+    }
+  ],
+  "bundleBytes": 136054686
+}
